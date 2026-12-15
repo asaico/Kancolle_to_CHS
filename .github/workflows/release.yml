@@ -1,0 +1,149 @@
+name: Build & Publish Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "发布版本号（例如 v1.5.0）"
+        required: true
+        type: string
+      title:
+        description: "Release 标题（留空默认：<版本号> 更新）"
+        required: false
+        type: string
+      notes:
+        description: "更新说明（留空则自动生成变更记录）"
+        required: false
+        type: string
+      prerelease:
+        description: "标记为预发布版（Beta）"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve release metadata
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+          REF_TYPE: ${{ github.ref_type }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            TAG="$(printf '%s' "$INPUT_TAG" | xargs)"
+            if [ -z "$TAG" ]; then
+              echo "Error: tag cannot be empty." >&2
+              exit 1
+            fi
+            if [[ "$TAG" =~ ^[0-9] ]]; then
+              TAG="v${TAG}"
+            fi
+          else
+            TAG="$REF_NAME"
+          fi
+
+          if ! git check-ref-format "refs/tags/$TAG"; then
+            echo "Error: invalid git tag name '$TAG'." >&2
+            exit 1
+          fi
+
+          TITLE="$(printf '%s' "$INPUT_TITLE" | xargs)"
+          if [ -z "$TITLE" ]; then
+            TITLE="${TAG} 更新"
+          fi
+
+          IS_PRERELEASE="false"
+          if [ "$INPUT_PRERELEASE" = "true" ] || [[ "$TAG" =~ -(beta|Beta|alpha|Alpha|rc|RC) ]]; then
+            IS_PRERELEASE="true"
+          fi
+
+          ZIP_NAME="Kancolle_to_CHS_${TAG}.zip"
+          ZIP_PATH="${RUNNER_TEMP}/${ZIP_NAME}"
+
+          {
+            echo "RELEASE_TAG=$TAG"
+            echo "RELEASE_TITLE=$TITLE"
+            echo "IS_PRERELEASE=$IS_PRERELEASE"
+            echo "ZIP_NAME=$ZIP_NAME"
+            echo "ZIP_PATH=$ZIP_PATH"
+          } >> "$GITHUB_ENV"
+
+      - name: Build release archive
+        run: |
+          if ! command -v zip >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y zip
+          fi
+
+          items=()
+          for target in cache text LICENSE README.md manifest.json; do
+            if [ -e "$target" ]; then
+              items+=("$target")
+            fi
+          done
+
+          if [ ${#items[@]} -eq 0 ]; then
+            echo "Error: no release files found." >&2
+            exit 1
+          fi
+
+          rm -f "$ZIP_PATH"
+          zip -r -q "$ZIP_PATH" "${items[@]}" -x '*/.*' '*/__MACOSX/*'
+
+          ls -lh "$ZIP_PATH"
+          unzip -l "$ZIP_PATH" | head -n 30
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF_TYPE: ${{ github.ref_type }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_NOTES: ${{ inputs.notes }}
+        run: |
+          if gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" "$ZIP_PATH" --clobber
+            edit_args=()
+            if [ -n "$(printf '%s' "$INPUT_TITLE" | xargs)" ]; then
+              edit_args+=(--title "$RELEASE_TITLE")
+            fi
+            if [ -n "$INPUT_NOTES" ]; then
+              edit_args+=(--notes "$INPUT_NOTES")
+            fi
+            if [ ${#edit_args[@]} -gt 0 ]; then
+              gh release edit "$RELEASE_TAG" "${edit_args[@]}"
+            fi
+          else
+            create_args=(--title "$RELEASE_TITLE")
+            if [ "$REF_TYPE" != "tag" ]; then
+              create_args+=(--target "$GITHUB_SHA")
+            fi
+            if [ "$IS_PRERELEASE" = "true" ]; then
+              create_args+=(--prerelease)
+            fi
+            if [ -n "$INPUT_NOTES" ]; then
+              create_args+=(--notes "$INPUT_NOTES")
+            else
+              create_args+=(--generate-notes)
+            fi
+            gh release create "$RELEASE_TAG" "$ZIP_PATH" "${create_args[@]}"
+          fi
