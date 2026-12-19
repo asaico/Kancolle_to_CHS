@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19.19",
+  "version": "2026-12-19.20",
   "files": [
     {
       "path": "npc.json",
@@ -13,7 +13,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 海防舰",
-      "sha256": "017ae2730a493abd3fcb2ced68ccebced619d6f23f1dbabb98800b069bd31316"
+      "sha256": "3663bf34a07983881f3d12a25b85b0e1489080985e07b9d057bdd91824ef755e"
     },
     {
       "path": "ships/dd.json",
@@ -55,7 +55,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 潜艇",
-      "sha256": "8f66a2478d1b47e1ce8850a0b1da7bd97045dd947306edbf22077b41e7cb8ee4"
+      "sha256": "5eb8def75431ac5ebc1ae79993f2c1b62c43491422571f27ee47559c27c1b27e"
     },
     {
       "path": "ships/aux.json",
