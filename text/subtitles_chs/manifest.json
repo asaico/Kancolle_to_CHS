@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19.20",
+  "version": "2026-12-19.24",
   "files": [
     {
       "path": "npc.json",
@@ -13,7 +13,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 海防舰",
-      "sha256": "3663bf34a07983881f3d12a25b85b0e1489080985e07b9d057bdd91824ef755e"
+      "sha256": "0b67bb795a9bbf6dcd5d42d5cfe79c34d4cf48c04d40336beae6f7095533a8e0"
     },
     {
       "path": "ships/dd.json",
@@ -55,14 +55,14 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 潜艇",
-      "sha256": "5eb8def75431ac5ebc1ae79993f2c1b62c43491422571f27ee47559c27c1b27e"
+      "sha256": "c626f0a2660e0af6fd8e8a1f590aebe9de3872011088d16a168caaed336224b0"
     },
     {
       "path": "ships/aux.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 辅助舰艇",
-      "sha256": "4b8cc3d6e40f71c539ffa3cbca8432e255a1ce8ee11182db7a5d95032dd1ae7a"
+      "sha256": "2cb16073df8b4db0c24516fe97410737958c1f1ece18d315ae7b549f732413f9"
     },
     {
       "path": "seasonal/winter.json",
