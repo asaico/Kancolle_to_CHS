@@ -1,0 +1,82 @@
+{
+  "version": "2026-12-19.3",
+  "files": [
+    {
+      "path": "npc.json",
+      "type": "npc",
+      "enabled": true,
+      "label": "NPC 语音（任务娘/道具屋/改修等）",
+      "sha256": "7f0f519267e0f06d0b1bb80dd73702333116b2d12e203632f61e02d21c7008d2"
+    },
+    {
+      "path": "ships/de.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 海防舰",
+      "sha256": "25178d82e7cba8459692517224690b8b73fd237c372f65dbaa74a8dad2c9009d"
+    },
+    {
+      "path": "ships/dd.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 驱逐舰",
+      "sha256": "3b9d3b2fac2a89e9fb10b0847c26436e263a8e6658dca45cf921dedd2b45978b"
+    },
+    {
+      "path": "ships/cl.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 轻巡/雷巡/练巡",
+      "sha256": "9ff2106758a863548b825b3d27e8c500a02b8e75dfa08e255f61810b51c07a4f"
+    },
+    {
+      "path": "ships/ca.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 重巡/航巡",
+      "sha256": "045ac8020dd5c66a7f6802dcf48b01379776d34c387f71c35475259ff09af895"
+    },
+    {
+      "path": "ships/bb.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 战列舰",
+      "sha256": "a0ea5efcad5ec30947cb585dd69a3d56825b0e95f5237eba993530af1714e2b9"
+    },
+    {
+      "path": "ships/cv.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 航空母舰",
+      "sha256": "623cab77437f271d6bfd5e3716257fad7a8342667bab23fb7d5613cdc6f34217"
+    },
+    {
+      "path": "ships/ss.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 潜艇",
+      "sha256": "b4b5bc1cb6cd67097ae223ecfecdc93233da867af99b687d65091671aa9f9f5c"
+    },
+    {
+      "path": "ships/aux.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "常驻 · 辅助舰艇",
+      "sha256": "4b8cc3d6e40f71c539ffa3cbca8432e255a1ce8ee11182db7a5d95032dd1ae7a"
+    },
+    {
+      "path": "seasonal/winter.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "季节限定 · 冬季",
+      "sha256": "71bc4904f529af5b4112b03fa578ed29bc65257f67c51fb6da451b2df939fe5f"
+    },
+    {
+      "path": "seasonal/xmas.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "季节限定 · 圣诞",
+      "sha256": "01b815ca3ddf2c147c03ce910e396548a3e58c95594a73e2f19471f3168101ff"
+    }
+  ]
+}
