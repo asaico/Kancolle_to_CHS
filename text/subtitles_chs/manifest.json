@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-19.10",
+  "version": "2026-12-19.19",
   "files": [
     {
       "path": "npc.json",
@@ -13,14 +13,14 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 海防舰",
-      "sha256": "0d3788f1a45c3874dbadafaa82e53134583d29382029e213e8b9a1f5128034ec"
+      "sha256": "017ae2730a493abd3fcb2ced68ccebced619d6f23f1dbabb98800b069bd31316"
     },
     {
       "path": "ships/dd.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 驱逐舰",
-      "sha256": "3b9d3b2fac2a89e9fb10b0847c26436e263a8e6658dca45cf921dedd2b45978b"
+      "sha256": "626252ffd93c3cffd1cabd0db331cf99ff4a56c6d0d920a347d693f7d4b092d0"
     },
     {
       "path": "ships/cl.json",
@@ -41,7 +41,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 战列舰",
-      "sha256": "a0ea5efcad5ec30947cb585dd69a3d56825b0e95f5237eba993530af1714e2b9"
+      "sha256": "3548c48a56d48c2f3dbbe93a0ad67996bd42962ed63a2a553ac8a574838c9a4e"
     },
     {
       "path": "ships/cv.json",
@@ -55,7 +55,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 潜艇",
-      "sha256": "b4b5bc1cb6cd67097ae223ecfecdc93233da867af99b687d65091671aa9f9f5c"
+      "sha256": "8f66a2478d1b47e1ce8850a0b1da7bd97045dd947306edbf22077b41e7cb8ee4"
     },
     {
       "path": "ships/aux.json",
@@ -76,7 +76,7 @@
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 圣诞",
-      "sha256": "84d50858b0875d92970de0c633c7a490521e82c3c310c43a6ea6d305d7d31aed"
+      "sha256": "b41007712f55cc22dab9e8be336fe11673b01a3485643a0e6216146bbf06e095"
     }
   ]
 }
