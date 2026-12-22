@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21.6",
+  "version": "2026-12-22.1",
   "files": [
     {
       "path": "npc.json",
@@ -13,56 +13,56 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 海防舰",
-      "sha256": "3b22beaa8e7692a250ba054537ead2059d49f531351f43ff293c8a29f361b4a0"
+      "sha256": "b7787a732325eb186d32485be89ac16c878a9acdde82982257979600eb3b8434"
     },
     {
       "path": "ships/dd.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 驱逐舰",
-      "sha256": "7f00b382994003fa972f6b7228d2dab7c6d95416df21b1543733b5453f559231"
+      "sha256": "a26111139c55cdb060ec8ab0cc8872dca34e25e0e853319419246b0dbb24cfe5"
     },
     {
       "path": "ships/cl.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 轻巡/雷巡/练巡",
-      "sha256": "d5ebd9a2a9b10c46f6c9fca55739b483aef671fd4f216d786953cc51992b567b"
+      "sha256": "65b5610cee189801f1cfacb9cce0eed1f0d6440d615c64c28170c9ef92fec27c"
     },
     {
       "path": "ships/ca.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 重巡/航巡",
-      "sha256": "95f16fa820d4fb72c7795d1728de0eaa31e758ed443180f01201d6e3d0b7f411"
+      "sha256": "60837ec0199c79896568545a66f8c01626f5901bfef2d63f5d2c910b32869b64"
     },
     {
       "path": "ships/bb.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 战列舰",
-      "sha256": "e14a6f9558bdba1ffa53c46fa77e4919951f632b29473fe52ee1c5a83930b87e"
+      "sha256": "bbf11288b0ce8512f75a8801db4d3fb03cafb830b5eea86c00c7822bea24803e"
     },
     {
       "path": "ships/cv.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 航空母舰",
-      "sha256": "4de3c4bfa476dbf18fe5b8121bad4e933c542b3894109581f284d1132b7fa413"
+      "sha256": "883f3e9e2cd80bbefbf439f0b053540bf5efa8042159c8688dd2ab0d571043f7"
     },
     {
       "path": "ships/ss.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 潜艇",
-      "sha256": "f5c84555e1c8b0d3ceff9cbd77aafdfed02382362abeacfac29ee7ce9e6b9a70"
+      "sha256": "152bf379e0c9b4e4b64cdc6bc88e2872fbaa517417f64b06e163f9b784f83c15"
     },
     {
       "path": "ships/aux.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 辅助舰艇",
-      "sha256": "15bdef6eb36e0f5bbf8e99e6df2d86c858dcd14fe35dee5e17bd6fddd7578f3d"
+      "sha256": "9dcceff9ad74056feb6fe959cca42702c851a912f902b1d8c9f705a13aaeb99d"
     },
     {
       "path": "seasonal/winter.json",
@@ -76,7 +76,7 @@
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 圣诞",
-      "sha256": "8b92f892a19a7d9be282a858f3b6aae70c6f0a4cd5a738109db47d3d08e90749"
+      "sha256": "50b8491e9817e925395a1bc13daeb63109922d8e5c5b7f892a8562435eef531e"
     }
   ]
 }
