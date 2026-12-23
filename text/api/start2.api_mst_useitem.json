@@ -344,6 +344,14 @@
     ]
   },
   {
+    "api_id": 80,
+    "api_name": "Xmas Select Gift Box",
+    "api_description": [
+      "2026年冬，在圣诞节赠送的<br>稍微大一点的礼物箱。<br>提督开启时可以选择名水上机<br>(当然也可以选择其他奖励)！",
+      ""
+    ]
+  },
+  {
     "api_id": 81,
     "api_name": "捷号章",
     "api_description": [
