@@ -344,14 +344,6 @@
     ]
   },
   {
-    "api_id": 80,
-    "api_name": "Xmas Select Gift Box",
-    "api_description": [
-      "2025年冬，在圣诞节赠送的稍微大一点的礼物箱。<br>提督在开启时可以选择英国舰载机<br>（当然也可以选择其他奖励）！",
-      ""
-    ]
-  },
-  {
     "api_id": 81,
     "api_name": "捷号章",
     "api_description": [
