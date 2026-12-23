@@ -1,0 +1,90 @@
+[
+  {
+    "api_id": 1,
+    "api_name": "海防舰"
+  },
+  {
+    "api_id": 2,
+    "api_name": "驱逐舰"
+  },
+  {
+    "api_id": 3,
+    "api_name": "轻巡洋舰"
+  },
+  {
+    "api_id": 4,
+    "api_name": "重雷装巡洋舰"
+  },
+  {
+    "api_id": 5,
+    "api_name": "重巡洋舰"
+  },
+  {
+    "api_id": 6,
+    "api_name": "航空巡洋舰"
+  },
+  {
+    "api_id": 7,
+    "api_name": "轻空母"
+  },
+  {
+    "api_id": 8,
+    "api_name": "战舰"
+  },
+  {
+    "api_id": 9,
+    "api_name": "战舰"
+  },
+  {
+    "api_id": 10,
+    "api_name": "航空战舰"
+  },
+  {
+    "api_id": 11,
+    "api_name": "正规空母"
+  },
+  {
+    "api_id": 12,
+    "api_name": "超弩级战舰"
+  },
+  {
+    "api_id": 13,
+    "api_name": "潜艇"
+  },
+  {
+    "api_id": 14,
+    "api_name": "潜水空母"
+  },
+  {
+    "api_id": 15,
+    "api_name": "补给舰"
+  },
+  {
+    "api_id": 16,
+    "api_name": "水上机母舰"
+  },
+  {
+    "api_id": 17,
+    "api_name": "登陆舰"
+  },
+  {
+    "api_id": 18,
+    "api_name": "装甲空母"
+  },
+  {
+    "api_id": 19,
+    "api_name": "工作舰"
+  },
+  {
+    "api_id": 20,
+    "api_name": "潜艇母舰"
+  },
+  {
+    "api_id": 21,
+    "api_name": "练习巡洋舰"
+  },
+  {
+    "api_id": 22,
+    "api_name": "补给舰"
+  }
+]

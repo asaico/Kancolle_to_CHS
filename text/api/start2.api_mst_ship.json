@@ -260,6 +260,14 @@
     "api_getmes": "舰队的偶像，小那珂登场！<br>多多关照啦！"
   },
   {
+    "api_id": 57,
+    "api_name": "大井改"
+  },
+  {
+    "api_id": 58,
+    "api_name": "北上改"
+  },
+  {
     "api_id": 59,
     "api_name": "古鹰",
     "api_getmes": "我叫古鹰。<br>要是能让大家多多了解重巡洋舰的优点，我会很开心的。"
@@ -330,6 +338,10 @@
     "api_getmes": "初次见面，我是利根级二号舰，筑摩。"
   },
   {
+    "api_id": 73,
+    "api_name": "最上改"
+  },
+  {
     "api_id": 74,
     "api_name": "祥凤",
     "api_getmes": "我是轻空母祥凤。<br>嗯，虽然个子有点小，但请务必把我编入提督的机动部队哦！"
@@ -370,6 +382,10 @@
     "api_getmes": "我是长门级战列舰二号舰陆奥。请多关照。<br>可别乱玩火哦……拜托你了。"
   },
   {
+    "api_id": 82,
+    "api_name": "伊势改"
+  },
+  {
     "api_id": 83,
     "api_name": "赤城",
     "api_getmes": "航空母舰，赤城。<br>如果要编成空母机动部队的话，就请交给我吧。"
@@ -386,13 +402,17 @@
   },
   {
     "api_id": 86,
-    "api_name": "比叡",
+    "api_name": "比睿",
     "api_getmes": "我是金刚姐姐的妹妹，比叡。<br>我想多积累经验，哪怕能更接近姐姐一点也好。"
   },
   {
     "api_id": 87,
     "api_name": "日向",
     "api_getmes": "你就是提督？嗯，也行吧。<br>伊势级战列舰二号舰，日向。姑且记住吧。"
+  },
+  {
+    "api_id": 88,
+    "api_name": "日向改"
   },
   {
     "api_id": 89,
@@ -470,6 +490,30 @@
     "api_getmes": "我是水上机母舰千代田。<br>姐姐千岁平时没有给您添麻烦吧？"
   },
   {
+    "api_id": 104,
+    "api_name": "千岁改"
+  },
+  {
+    "api_id": 105,
+    "api_name": "千代田改"
+  },
+  {
+    "api_id": 106,
+    "api_name": "千岁甲"
+  },
+  {
+    "api_id": 107,
+    "api_name": "千代田甲"
+  },
+  {
+    "api_id": 108,
+    "api_name": "千岁航"
+  },
+  {
+    "api_id": 109,
+    "api_name": "千代田航"
+  },
+  {
     "api_id": 110,
     "api_name": "翔鹤",
     "api_getmes": "我是翔鹤级航空母舰一号舰，翔鹤。<br>为了哪怕能再接近一航战、二航战的前辈们一点，<br>我会和瑞鹤一起加油的！"
@@ -478,6 +522,10 @@
     "api_id": 111,
     "api_name": "瑞鹤",
     "api_getmes": "我是翔鹤级航空母舰二号舰，妹妹瑞鹤。<br>说我是幸运空母？才不是那样，我只是拼命在努力……<br>而已。只要还有舰载机，我就不会输！"
+  },
+  {
+    "api_id": 112,
+    "api_name": "瑞鹤改"
   },
   {
     "api_id": 113,
@@ -500,9 +548,25 @@
     "api_getmes": "我是瑞凤。<br>虽然是轻空母，不过练度提上来之后，<br>也能展现出不输正规空母的活跃表现哦。"
   },
   {
+    "api_id": 117,
+    "api_name": "瑞凤改"
+  },
+  {
+    "api_id": 118,
+    "api_name": "大井改二"
+  },
+  {
+    "api_id": 119,
+    "api_name": "北上改二"
+  },
+  {
     "api_id": 120,
     "api_name": "三隈",
     "api_getmes": "贵安，我是三隈。<br>请问最上小姐在哪儿呢？"
+  },
+  {
+    "api_id": 121,
+    "api_name": "三隈改"
   },
   {
     "api_id": 122,
@@ -540,6 +604,14 @@
     "api_getmes": "Guten Tag……啊，不对，不好意思……<br>请叫我“八”就好。"
   },
   {
+    "api_id": 129,
+    "api_name": "铃谷改"
+  },
+  {
+    "api_id": 130,
+    "api_name": "熊野改"
+  },
+  {
     "api_id": 131,
     "api_name": "大和",
     "api_getmes": "大和级战列舰，一号舰，大和。<br>前来报到！"
@@ -565,6 +637,10 @@
     "api_getmes": "夕云级驱逐舰四号舰，长波大人就是我啦！<br>上吧，哦——！"
   },
   {
+    "api_id": 136,
+    "api_name": "大和改"
+  },
+  {
     "api_id": 137,
     "api_name": "阿贺野",
     "api_getmes": "你好呀——！<br>我是最新锐轻巡阿贺野。呵呵。"
@@ -585,9 +661,53 @@
     "api_getmes": "呀！阿贺野级轻巡四号舰，酒匂！<br>司令，请多指教哦！"
   },
   {
+    "api_id": 141,
+    "api_name": "五十铃改二"
+  },
+  {
+    "api_id": 142,
+    "api_name": "衣笠改二"
+  },
+  {
     "api_id": 143,
     "api_name": "武藏",
     "api_getmes": "哼，让你久等了吧……<br>大和级战列舰二号舰，武藏。参上！"
+  },
+  {
+    "api_id": 144,
+    "api_name": "夕立改二"
+  },
+  {
+    "api_id": 145,
+    "api_name": "时雨改二"
+  },
+  {
+    "api_id": 146,
+    "api_name": "木曾改二"
+  },
+  {
+    "api_id": 147,
+    "api_name": "Верный"
+  },
+  {
+    "api_id": 148,
+    "api_name": "武藏改"
+  },
+  {
+    "api_id": 149,
+    "api_name": "金刚改二"
+  },
+  {
+    "api_id": 150,
+    "api_name": "比睿改二"
+  },
+  {
+    "api_id": 151,
+    "api_name": "榛名改二"
+  },
+  {
+    "api_id": 152,
+    "api_name": "雾岛改二"
   },
   {
     "api_id": 153,
@@ -603,6 +723,26 @@
     "api_id": 155,
     "api_name": "伊401",
     "api_getmes": "提督，贵安。我是潜特型二号舰，伊401。<br>叫我汐欧伊就好哦。"
+  },
+  {
+    "api_id": 156,
+    "api_name": "大凤改"
+  },
+  {
+    "api_id": 157,
+    "api_name": "龙骧改二"
+  },
+  {
+    "api_id": 158,
+    "api_name": "川内改二"
+  },
+  {
+    "api_id": 159,
+    "api_name": "神通改二"
+  },
+  {
+    "api_id": 160,
+    "api_name": "那珂改二"
   },
   {
     "api_id": 161,
@@ -630,6 +770,10 @@
     "api_getmes": "太好啦！我出现啦，蹦！我是卯月！<br>大家都叫我小卯！"
   },
   {
+    "api_id": 166,
+    "api_name": "秋津丸改"
+  },
+  {
     "api_id": 167,
     "api_name": "矶风",
     "api_getmes": "阳炎级驱逐舰十二号舰，矶风。<br>放心，我会保护你的。"
@@ -655,6 +799,14 @@
     "api_getmes": "Guten Tag.<br>我是Bismarck级战列舰的首舰，Bismarck。<br>给我牢牢记住哦。"
   },
   {
+    "api_id": 172,
+    "api_name": "Bismarck改"
+  },
+  {
+    "api_id": 173,
+    "api_name": "Bismarck zwei"
+  },
+  {
     "api_id": 174,
     "api_name": "Z1",
     "api_getmes": "Guten Morgen.<br>我的名字是Leberecht Maass。<br>叫我莱贝就好……嗯。"
@@ -668,6 +820,22 @@
     "api_id": 176,
     "api_name": "Prinz Eugen",
     "api_getmes": "Guten Morgen.<br>我是重巡Prinz Eugen，请多指教啦！"
+  },
+  {
+    "api_id": 177,
+    "api_name": "Prinz Eugen改"
+  },
+  {
+    "api_id": 178,
+    "api_name": "Bismarck drei"
+  },
+  {
+    "api_id": 179,
+    "api_name": "Z1 zwei"
+  },
+  {
+    "api_id": 180,
+    "api_name": "Z3 zwei"
   },
   {
     "api_id": 181,
@@ -690,9 +858,25 @@
     "api_getmes": "您好呀。我是潜水母舰大鲸。<br>我还有许多不足之处，还请多多关照。"
   },
   {
+    "api_id": 185,
+    "api_name": "龙凤"
+  },
+  {
     "api_id": 186,
     "api_name": "时津风",
     "api_getmes": "阳炎级驱逐舰十号舰。<br>时津风……出动啦。"
+  },
+  {
+    "api_id": 187,
+    "api_name": "明石改"
+  },
+  {
+    "api_id": 188,
+    "api_name": "利根改二"
+  },
+  {
+    "api_id": 189,
+    "api_name": "筑摩改二"
   },
   {
     "api_id": 190,
@@ -705,9 +889,553 @@
     "api_getmes": "遇到这么棒的提督真开心呢。<br>我是伊十九哦。没错，叫我伊库也可以哦！"
   },
   {
+    "api_id": 192,
+    "api_name": "那智改二"
+  },
+  {
+    "api_id": 193,
+    "api_name": "足柄改二"
+  },
+  {
+    "api_id": 194,
+    "api_name": "羽黑改二"
+  },
+  {
+    "api_id": 195,
+    "api_name": "绫波改二"
+  },
+  {
+    "api_id": 196,
+    "api_name": "飞龙改二"
+  },
+  {
+    "api_id": 197,
+    "api_name": "苍龙改二"
+  },
+  {
+    "api_id": 198,
+    "api_name": "霰改二"
+  },
+  {
+    "api_id": 199,
+    "api_name": "大潮改二"
+  },
+  {
+    "api_id": 200,
+    "api_name": "阿武隈改二"
+  },
+  {
+    "api_id": 201,
+    "api_name": "吹雪改"
+  },
+  {
+    "api_id": 202,
+    "api_name": "白雪改"
+  },
+  {
+    "api_id": 203,
+    "api_name": "初雪改"
+  },
+  {
+    "api_id": 204,
+    "api_name": "深雪改"
+  },
+  {
+    "api_id": 205,
+    "api_name": "丛云改"
+  },
+  {
+    "api_id": 206,
+    "api_name": "矶波改"
+  },
+  {
+    "api_id": 207,
+    "api_name": "绫波改"
+  },
+  {
+    "api_id": 208,
+    "api_name": "敷波改"
+  },
+  {
+    "api_id": 209,
+    "api_name": "金刚改"
+  },
+  {
+    "api_id": 210,
+    "api_name": "比睿改"
+  },
+  {
+    "api_id": 211,
+    "api_name": "榛名改"
+  },
+  {
+    "api_id": 212,
+    "api_name": "雾岛改"
+  },
+  {
+    "api_id": 213,
+    "api_name": "天龙改"
+  },
+  {
+    "api_id": 214,
+    "api_name": "龙田改"
+  },
+  {
+    "api_id": 215,
+    "api_name": "球磨改"
+  },
+  {
+    "api_id": 216,
+    "api_name": "多摩改"
+  },
+  {
+    "api_id": 217,
+    "api_name": "木曾改"
+  },
+  {
+    "api_id": 218,
+    "api_name": "长良改"
+  },
+  {
+    "api_id": 219,
+    "api_name": "五十铃改"
+  },
+  {
+    "api_id": 220,
+    "api_name": "由良改"
+  },
+  {
+    "api_id": 221,
+    "api_name": "名取改"
+  },
+  {
+    "api_id": 222,
+    "api_name": "川内改"
+  },
+  {
+    "api_id": 223,
+    "api_name": "神通改"
+  },
+  {
+    "api_id": 224,
+    "api_name": "那珂改"
+  },
+  {
+    "api_id": 225,
+    "api_name": "阳炎改"
+  },
+  {
+    "api_id": 226,
+    "api_name": "不知火改"
+  },
+  {
+    "api_id": 227,
+    "api_name": "黑潮改"
+  },
+  {
+    "api_id": 228,
+    "api_name": "雪风改"
+  },
+  {
+    "api_id": 229,
+    "api_name": "岛风改"
+  },
+  {
+    "api_id": 230,
+    "api_name": "胧改"
+  },
+  {
+    "api_id": 231,
+    "api_name": "曙改"
+  },
+  {
+    "api_id": 232,
+    "api_name": "涟改"
+  },
+  {
+    "api_id": 233,
+    "api_name": "潮改"
+  },
+  {
+    "api_id": 234,
+    "api_name": "晓改"
+  },
+  {
+    "api_id": 235,
+    "api_name": "响改"
+  },
+  {
+    "api_id": 236,
+    "api_name": "雷改"
+  },
+  {
+    "api_id": 237,
+    "api_name": "电改"
+  },
+  {
+    "api_id": 238,
+    "api_name": "初春改"
+  },
+  {
+    "api_id": 239,
+    "api_name": "子日改"
+  },
+  {
+    "api_id": 240,
+    "api_name": "若叶改"
+  },
+  {
+    "api_id": 241,
+    "api_name": "初霜改"
+  },
+  {
+    "api_id": 242,
+    "api_name": "白露改"
+  },
+  {
+    "api_id": 243,
+    "api_name": "时雨改"
+  },
+  {
+    "api_id": 244,
+    "api_name": "村雨改"
+  },
+  {
+    "api_id": 245,
+    "api_name": "夕立改"
+  },
+  {
+    "api_id": 246,
+    "api_name": "五月雨改"
+  },
+  {
+    "api_id": 247,
+    "api_name": "凉风改"
+  },
+  {
+    "api_id": 248,
+    "api_name": "朝潮改"
+  },
+  {
+    "api_id": 249,
+    "api_name": "大潮改"
+  },
+  {
+    "api_id": 250,
+    "api_name": "满潮改"
+  },
+  {
+    "api_id": 251,
+    "api_name": "荒潮改"
+  },
+  {
+    "api_id": 252,
+    "api_name": "霰改"
+  },
+  {
+    "api_id": 253,
+    "api_name": "霞改"
+  },
+  {
+    "api_id": 254,
+    "api_name": "睦月改"
+  },
+  {
+    "api_id": 255,
+    "api_name": "如月改"
+  },
+  {
+    "api_id": 256,
+    "api_name": "皋月改"
+  },
+  {
+    "api_id": 257,
+    "api_name": "文月改"
+  },
+  {
+    "api_id": 258,
+    "api_name": "长月改"
+  },
+  {
+    "api_id": 259,
+    "api_name": "菊月改"
+  },
+  {
+    "api_id": 260,
+    "api_name": "三日月改"
+  },
+  {
+    "api_id": 261,
+    "api_name": "望月改"
+  },
+  {
+    "api_id": 262,
+    "api_name": "古鹰改"
+  },
+  {
+    "api_id": 263,
+    "api_name": "加古改"
+  },
+  {
+    "api_id": 264,
+    "api_name": "青叶改"
+  },
+  {
+    "api_id": 265,
+    "api_name": "妙高改"
+  },
+  {
+    "api_id": 266,
+    "api_name": "那智改"
+  },
+  {
+    "api_id": 267,
+    "api_name": "足柄改"
+  },
+  {
+    "api_id": 268,
+    "api_name": "羽黑改"
+  },
+  {
+    "api_id": 269,
+    "api_name": "高雄改"
+  },
+  {
+    "api_id": 270,
+    "api_name": "爱宕改"
+  },
+  {
+    "api_id": 271,
+    "api_name": "摩耶改"
+  },
+  {
+    "api_id": 272,
+    "api_name": "鸟海改"
+  },
+  {
+    "api_id": 273,
+    "api_name": "利根改"
+  },
+  {
+    "api_id": 274,
+    "api_name": "筑摩改"
+  },
+  {
+    "api_id": 275,
+    "api_name": "长门改"
+  },
+  {
+    "api_id": 276,
+    "api_name": "陆奥改"
+  },
+  {
+    "api_id": 277,
+    "api_name": "赤城改"
+  },
+  {
+    "api_id": 278,
+    "api_name": "加贺改"
+  },
+  {
+    "api_id": 279,
+    "api_name": "苍龙改"
+  },
+  {
+    "api_id": 280,
+    "api_name": "飞龙改"
+  },
+  {
+    "api_id": 281,
+    "api_name": "龙骧改"
+  },
+  {
+    "api_id": 282,
+    "api_name": "祥凤改"
+  },
+  {
+    "api_id": 283,
+    "api_name": "飞鹰改"
+  },
+  {
+    "api_id": 284,
+    "api_name": "隼鹰改"
+  },
+  {
+    "api_id": 285,
+    "api_name": "凤翔改"
+  },
+  {
+    "api_id": 286,
+    "api_name": "扶桑改"
+  },
+  {
+    "api_id": 287,
+    "api_name": "山城改"
+  },
+  {
+    "api_id": 288,
+    "api_name": "翔鹤改"
+  },
+  {
+    "api_id": 289,
+    "api_name": "鬼怒改"
+  },
+  {
+    "api_id": 290,
+    "api_name": "阿武隈改"
+  },
+  {
+    "api_id": 291,
+    "api_name": "千岁航改"
+  },
+  {
+    "api_id": 292,
+    "api_name": "千代田航改"
+  },
+  {
+    "api_id": 293,
+    "api_name": "夕张改"
+  },
+  {
+    "api_id": 294,
+    "api_name": "舞风改"
+  },
+  {
+    "api_id": 295,
+    "api_name": "衣笠改"
+  },
+  {
+    "api_id": 296,
+    "api_name": "千岁航改二"
+  },
+  {
+    "api_id": 297,
+    "api_name": "千代田航改二"
+  },
+  {
     "api_id": 299,
     "api_name": "Scamp",
     "api_getmes": "你就是Admiral？哼——这样啊！<br>我就是Gato级潜艇Scamp啦。<br>我可是相当……能打的哦？嘛，多关照。"
+  },
+  {
+    "api_id": 300,
+    "api_name": "初风改"
+  },
+  {
+    "api_id": 301,
+    "api_name": "秋云改"
+  },
+  {
+    "api_id": 302,
+    "api_name": "夕云改"
+  },
+  {
+    "api_id": 303,
+    "api_name": "卷云改"
+  },
+  {
+    "api_id": 304,
+    "api_name": "长波改"
+  },
+  {
+    "api_id": 305,
+    "api_name": "阿贺野改"
+  },
+  {
+    "api_id": 306,
+    "api_name": "能代改"
+  },
+  {
+    "api_id": 307,
+    "api_name": "矢矧改"
+  },
+  {
+    "api_id": 308,
+    "api_name": "弥生改"
+  },
+  {
+    "api_id": 309,
+    "api_name": "卯月改"
+  },
+  {
+    "api_id": 310,
+    "api_name": "Z1改"
+  },
+  {
+    "api_id": 311,
+    "api_name": "Z3改"
+  },
+  {
+    "api_id": 312,
+    "api_name": "滨风改"
+  },
+  {
+    "api_id": 313,
+    "api_name": "谷风改"
+  },
+  {
+    "api_id": 314,
+    "api_name": "酒匂改"
+  },
+  {
+    "api_id": 316,
+    "api_name": "天津风改"
+  },
+  {
+    "api_id": 317,
+    "api_name": "浦风改"
+  },
+  {
+    "api_id": 318,
+    "api_name": "龙凤改"
+  },
+  {
+    "api_id": 319,
+    "api_name": "妙高改二"
+  },
+  {
+    "api_id": 320,
+    "api_name": "矶风改"
+  },
+  {
+    "api_id": 321,
+    "api_name": "大淀改"
+  },
+  {
+    "api_id": 322,
+    "api_name": "时津风改"
+  },
+  {
+    "api_id": 323,
+    "api_name": "春雨改"
+  },
+  {
+    "api_id": 324,
+    "api_name": "早霜改"
+  },
+  {
+    "api_id": 325,
+    "api_name": "清霜改"
+  },
+  {
+    "api_id": 326,
+    "api_name": "初春改二"
+  },
+  {
+    "api_id": 327,
+    "api_name": "朝云改"
+  },
+  {
+    "api_id": 328,
+    "api_name": "山云改"
+  },
+  {
+    "api_id": 329,
+    "api_name": "野分改"
+  },
+  {
+    "api_id": 330,
+    "api_name": "秋月改"
   },
   {
     "api_id": 331,
@@ -720,6 +1448,246 @@
     "api_getmes": "我是云龙级航空母舰三号舰，葛城！<br>诶？说什么水上防空炮台？<br>才、才不是呢！提督，你在胡说什么啊！"
   },
   {
+    "api_id": 334,
+    "api_name": "U-511改"
+  },
+  {
+    "api_id": 343,
+    "api_name": "香取改"
+  },
+  {
+    "api_id": 344,
+    "api_name": "朝霜改"
+  },
+  {
+    "api_id": 345,
+    "api_name": "高波改"
+  },
+  {
+    "api_id": 346,
+    "api_name": "照月改"
+  },
+  {
+    "api_id": 347,
+    "api_name": "Libeccio改"
+  },
+  {
+    "api_id": 348,
+    "api_name": "瑞穗改"
+  },
+  {
+    "api_id": 349,
+    "api_name": "风云改"
+  },
+  {
+    "api_id": 350,
+    "api_name": "海风改"
+  },
+  {
+    "api_id": 351,
+    "api_name": "江风改"
+  },
+  {
+    "api_id": 352,
+    "api_name": "速吸改"
+  },
+  {
+    "api_id": 353,
+    "api_name": "Graf Zeppelin改"
+  },
+  {
+    "api_id": 354,
+    "api_name": "岚改"
+  },
+  {
+    "api_id": 355,
+    "api_name": "萩风改"
+  },
+  {
+    "api_id": 356,
+    "api_name": "鹿岛改"
+  },
+  {
+    "api_id": 357,
+    "api_name": "初月改"
+  },
+  {
+    "api_id": 358,
+    "api_name": "Zara改"
+  },
+  {
+    "api_id": 359,
+    "api_name": "冲波改"
+  },
+  {
+    "api_id": 360,
+    "api_name": "Iowa改"
+  },
+  {
+    "api_id": 361,
+    "api_name": "Pola改"
+  },
+  {
+    "api_id": 362,
+    "api_name": "亲潮改"
+  },
+  {
+    "api_id": 363,
+    "api_name": "春风改"
+  },
+  {
+    "api_id": 364,
+    "api_name": "Warspite改"
+  },
+  {
+    "api_id": 365,
+    "api_name": "Aquila改"
+  },
+  {
+    "api_id": 366,
+    "api_name": "水无月改"
+  },
+  {
+    "api_id": 367,
+    "api_name": "伊26改"
+  },
+  {
+    "api_id": 368,
+    "api_name": "浦波改"
+  },
+  {
+    "api_id": 369,
+    "api_name": "山风改"
+  },
+  {
+    "api_id": 370,
+    "api_name": "朝风改"
+  },
+  {
+    "api_id": 371,
+    "api_name": "松风改"
+  },
+  {
+    "api_id": 372,
+    "api_name": "Commandant Teste改"
+  },
+  {
+    "api_id": 373,
+    "api_name": "藤波改"
+  },
+  {
+    "api_id": 374,
+    "api_name": "伊13改"
+  },
+  {
+    "api_id": 375,
+    "api_name": "伊14改"
+  },
+  {
+    "api_id": 376,
+    "api_name": "占守改"
+  },
+  {
+    "api_id": 377,
+    "api_name": "国后改"
+  },
+  {
+    "api_id": 378,
+    "api_name": "八丈改"
+  },
+  {
+    "api_id": 379,
+    "api_name": "石垣改"
+  },
+  {
+    "api_id": 380,
+    "api_name": "大鹰改"
+  },
+  {
+    "api_id": 381,
+    "api_name": "神鹰改"
+  },
+  {
+    "api_id": 382,
+    "api_name": "云鹰改"
+  },
+  {
+    "api_id": 383,
+    "api_name": "择捉改"
+  },
+  {
+    "api_id": 384,
+    "api_name": "松轮改"
+  },
+  {
+    "api_id": 385,
+    "api_name": "佐渡改"
+  },
+  {
+    "api_id": 386,
+    "api_name": "对马改"
+  },
+  {
+    "api_id": 387,
+    "api_name": "旗风改"
+  },
+  {
+    "api_id": 390,
+    "api_name": "天雾改"
+  },
+  {
+    "api_id": 391,
+    "api_name": "狭雾改"
+  },
+  {
+    "api_id": 392,
+    "api_name": "Richelieu改"
+  },
+  {
+    "api_id": 393,
+    "api_name": "Ark Royal改"
+  },
+  {
+    "api_id": 394,
+    "api_name": "Jervis改"
+  },
+  {
+    "api_id": 395,
+    "api_name": "Ташкент改"
+  },
+  {
+    "api_id": 396,
+    "api_name": "Gambier Bay改"
+  },
+  {
+    "api_id": 397,
+    "api_name": "Intrepid改"
+  },
+  {
+    "api_id": 398,
+    "api_name": "伊168改"
+  },
+  {
+    "api_id": 399,
+    "api_name": "伊58改"
+  },
+  {
+    "api_id": 400,
+    "api_name": "伊8改"
+  },
+  {
+    "api_id": 401,
+    "api_name": "伊19改"
+  },
+  {
+    "api_id": 402,
+    "api_name": "丸输改"
+  },
+  {
+    "api_id": 403,
+    "api_name": "伊401改"
+  },
+  {
     "api_id": 404,
     "api_name": "云龙",
     "api_getmes": "云龙级航空母舰，云龙，前来报到。<br>提督，请多关照了。"
@@ -730,6 +1698,18 @@
     "api_getmes": "我是白露级驱逐舰五号舰春雨，是的。<br>运输作战就请交给我……吧。"
   },
   {
+    "api_id": 406,
+    "api_name": "云龙改"
+  },
+  {
+    "api_id": 407,
+    "api_name": "潮改二"
+  },
+  {
+    "api_id": 408,
+    "api_name": "隼鹰改二"
+  },
+  {
     "api_id": 409,
     "api_name": "早霜",
     "api_getmes": "又……回到这片海了呢。<br>夕云级驱逐舰，早霜……向您报到。"
@@ -738,6 +1718,14 @@
     "api_id": 410,
     "api_name": "清霜",
     "api_getmes": "你好！我是夕云级的最后一艘，清霜。<br>来晚了，请多关照！"
+  },
+  {
+    "api_id": 411,
+    "api_name": "扶桑改二"
+  },
+  {
+    "api_id": 412,
+    "api_name": "山城改二"
   },
   {
     "api_id": 413,
@@ -753,6 +1741,26 @@
     "api_id": 415,
     "api_name": "野分",
     "api_getmes": "阳炎级驱逐舰，野分，前来报到。<br>来吧，司令，我们出发吧。"
+  },
+  {
+    "api_id": 416,
+    "api_name": "古鹰改二"
+  },
+  {
+    "api_id": 417,
+    "api_name": "加古改二"
+  },
+  {
+    "api_id": 418,
+    "api_name": "皋月改二"
+  },
+  {
+    "api_id": 419,
+    "api_name": "初霜改二"
+  },
+  {
+    "api_id": 420,
+    "api_name": "丛云改二"
   },
   {
     "api_id": 421,
@@ -780,6 +1788,26 @@
     "api_getmes": "哟！我是夕云级驱逐舰十六号舰朝霜。<br>给我记好了，别忘了啊……喂！"
   },
   {
+    "api_id": 426,
+    "api_name": "吹雪改二"
+  },
+  {
+    "api_id": 427,
+    "api_name": "鸟海改二"
+  },
+  {
+    "api_id": 428,
+    "api_name": "摩耶改二"
+  },
+  {
+    "api_id": 429,
+    "api_name": "天城改"
+  },
+  {
+    "api_id": 430,
+    "api_name": "葛城改"
+  },
+  {
     "api_id": 431,
     "api_name": "U-511",
     "api_getmes": "隶属德国海军，潜艇U-511。<br>请叫我U。<br>我从很远的地方来到这里。请多多关照……"
@@ -793,6 +1821,26 @@
     "api_id": 433,
     "api_name": "Saratoga",
     "api_getmes": "Hello！我是航空母舰Saratoga。<br>提督，请叫我萨拉吧。请多多指教。"
+  },
+  {
+    "api_id": 434,
+    "api_name": "睦月改二"
+  },
+  {
+    "api_id": 435,
+    "api_name": "如月改二"
+  },
+  {
+    "api_id": 436,
+    "api_name": "吕500"
+  },
+  {
+    "api_id": 437,
+    "api_name": "晓改二"
+  },
+  {
+    "api_id": 438,
+    "api_name": "Saratoga改"
   },
   {
     "api_id": 439,
@@ -830,6 +1878,14 @@
     "api_getmes": "我是水上机母舰秋津洲！<br>要把我和这只大艇酱一起记住哦！"
   },
   {
+    "api_id": 446,
+    "api_name": "Italia"
+  },
+  {
+    "api_id": 447,
+    "api_name": "Roma改"
+  },
+  {
     "api_id": 448,
     "api_name": "Zara",
     "api_getmes": "Buongiorno！我是Zara级重巡一号舰Zara！<br>我的信条是坚韧不拔。提督，请多指教啦！"
@@ -838,6 +1894,10 @@
     "api_id": 449,
     "api_name": "Pola",
     "api_getmes": "Buongiorno——<br>我是Zara级重巡三号舰——Pola——<br>正是什么都想挑战的年纪。我会加油的——"
+  },
+  {
+    "api_id": 450,
+    "api_name": "秋津洲改"
   },
   {
     "api_id": 451,
@@ -890,9 +1950,45 @@
     "api_getmes": "早上好！<br>我是航空机搭载给油舰，速吸！<br>我会努力支援大家的！"
   },
   {
+    "api_id": 461,
+    "api_name": "翔鹤改二"
+  },
+  {
+    "api_id": 462,
+    "api_name": "瑞鹤改二"
+  },
+  {
+    "api_id": 463,
+    "api_name": "朝潮改二"
+  },
+  {
+    "api_id": 464,
+    "api_name": "霞改二"
+  },
+  {
     "api_id": 465,
     "api_name": "鹿岛",
     "api_getmes": "提督先生，辛苦了。<br>练习巡洋舰鹿岛，前来报到。呵呵。"
+  },
+  {
+    "api_id": 466,
+    "api_name": "翔鹤改二甲"
+  },
+  {
+    "api_id": 467,
+    "api_name": "瑞鹤改二甲"
+  },
+  {
+    "api_id": 468,
+    "api_name": "朝潮改二丁"
+  },
+  {
+    "api_id": 469,
+    "api_name": "江风改二"
+  },
+  {
+    "api_id": 470,
+    "api_name": "霞改二乙"
   },
   {
     "api_id": 471,
@@ -918,6 +2014,18 @@
     "api_id": 475,
     "api_name": "旗风",
     "api_getmes": "司令，神风级驱逐舰旗风前来报到。<br>请允许我随行效劳，今后还请多多关照。"
+  },
+  {
+    "api_id": 476,
+    "api_name": "神风改"
+  },
+  {
+    "api_id": 477,
+    "api_name": "天龙改二"
+  },
+  {
+    "api_id": 478,
+    "api_name": "龙田改二"
   },
   {
     "api_id": 479,
@@ -955,6 +2063,22 @@
     "api_getmes": "我是特I型驱逐舰、吹雪级的末妹，浦波。<br>司令官，今后请多多指教。"
   },
   {
+    "api_id": 487,
+    "api_name": "鬼怒改二"
+  },
+  {
+    "api_id": 488,
+    "api_name": "由良改二"
+  },
+  {
+    "api_id": 489,
+    "api_name": "满潮改二"
+  },
+  {
+    "api_id": 490,
+    "api_name": "荒潮改二"
+  },
+  {
     "api_id": 491,
     "api_name": "Commandant Teste",
     "api_getmes": "Bonjour！Enchantée.<br>Je m'appelle Commandant Teste.<br>提督，今后请多多关照。"
@@ -980,9 +2104,69 @@
     "api_getmes": "我是专为运用晴岚而诞生的伊号潜艇，伊14。<br>可以叫我伊佑哦。提督，请多关照啦！"
   },
   {
+    "api_id": 496,
+    "api_name": "Zara Due"
+  },
+  {
+    "api_id": 497,
+    "api_name": "白露改二"
+  },
+  {
+    "api_id": 498,
+    "api_name": "村雨改二"
+  },
+  {
+    "api_id": 499,
+    "api_name": "神威改"
+  },
+  {
+    "api_id": 500,
+    "api_name": "神威改母"
+  },
+  {
+    "api_id": 501,
+    "api_name": "最上改二"
+  },
+  {
+    "api_id": 502,
+    "api_name": "三隈改二"
+  },
+  {
+    "api_id": 503,
+    "api_name": "铃谷改二"
+  },
+  {
+    "api_id": 504,
+    "api_name": "熊野改二"
+  },
+  {
+    "api_id": 506,
+    "api_name": "最上改二特"
+  },
+  {
+    "api_id": 507,
+    "api_name": "三隈改二特"
+  },
+  {
+    "api_id": 508,
+    "api_name": "铃谷航改二"
+  },
+  {
+    "api_id": 509,
+    "api_name": "熊野航改二"
+  },
+  {
     "api_id": 511,
     "api_name": "Гангут",
     "api_getmes": "你这家伙就是提督吗。哼。<br>我是Гангут级一号舰，Гангут。<br>面相不错，很好。"
+  },
+  {
+    "api_id": 512,
+    "api_name": "Октябрьская революция"
+  },
+  {
+    "api_id": 513,
+    "api_name": "Гангут два"
   },
   {
     "api_id": 514,
@@ -1040,6 +2224,10 @@
     "api_getmes": "我是海防舰，松轮。<br>那个……择捉……我也会……加油的……"
   },
   {
+    "api_id": 526,
+    "api_name": "大鹰"
+  },
+  {
     "api_id": 527,
     "api_name": "岸波",
     "api_getmes": "我是夕云级驱逐舰十五号舰，岸波。<br>您就是提督吗？这样啊，也行。<br>岸波，向第三十一驱逐队报到。"
@@ -1048,6 +2236,14 @@
     "api_id": 528,
     "api_name": "早波",
     "api_getmes": "姐姐，司令，辛苦啦！<br>夕云级十二号舰，早波来报到了！"
+  },
+  {
+    "api_id": 529,
+    "api_name": "大鹰改二"
+  },
+  {
+    "api_id": 530,
+    "api_name": "伊504"
   },
   {
     "api_id": 531,
@@ -1065,9 +2261,30 @@
     "api_getmes": "秋月级防空驱逐舰八号舰，冬月，报到。<br>阿凉，让你久等了啊。提督，一起守护吧。<br>守护那些……重要之物。"
   },
   {
+    "api_id": 534,
+    "api_name": "神鹰",
+    "api_getmes": "Guten Tag……不对，你好。<br>我叫神鹰……那个……是航空母舰。<br>还有很多地方不太习惯，真是抱歉。但我会努力的。"
+  },
+  {
     "api_id": 535,
     "api_name": "Luigi Torelli",
     "api_getmes": "Ciao！我就是那个，Luigi Torelli哦。<br>对呢，托雷利……嗯——叫我路易就好啦。"
+  },
+  {
+    "api_id": 536,
+    "api_name": "神鹰改二"
+  },
+  {
+    "api_id": 537,
+    "api_name": "凉月改"
+  },
+  {
+    "api_id": 538,
+    "api_name": "冬月改"
+  },
+  {
+    "api_id": 539,
+    "api_name": "UIT-25"
   },
   {
     "api_id": 540,
@@ -1075,9 +2292,46 @@
     "api_getmes": "择捉级海防舰，对马。在此报到……<br>这副为了防卫南方航线而建造的身体……<br>我打算尽情发挥一番的。敬请期待……哦。"
   },
   {
+    "api_id": 541,
+    "api_name": "长门改二"
+  },
+  {
+    "api_id": 542,
+    "api_name": "夕云改二"
+  },
+  {
+    "api_id": 543,
+    "api_name": "长波改二"
+  },
+  {
+    "api_id": 544,
+    "api_name": "Gambier Bay",
+    "api_getmes": "It's a pleasure to meet you.<br>My name is Gambier Bay……哇啊！别、别开炮！<br>呼……太、太好了！"
+  },
+  {
+    "api_id": 545,
+    "api_name": "Saratoga Mk.II"
+  },
+  {
+    "api_id": 546,
+    "api_name": "武藏改二"
+  },
+  {
+    "api_id": 547,
+    "api_name": "多摩改二"
+  },
+  {
+    "api_id": 548,
+    "api_name": "文月改二"
+  },
+  {
     "api_id": 549,
     "api_name": "Intrepid",
     "api_getmes": "Hi！Essex级航空母舰，五号舰。我是Intrepid！<br>你就是Admiral吧？真帅气呢。<br>来，一起走吧？可以吗？"
+  },
+  {
+    "api_id": 550,
+    "api_name": "Saratoga Mk.II Mod.2"
   },
   {
     "api_id": 551,
@@ -1090,8 +2344,40 @@
     "api_getmes": "日振级海防舰二号舰，大东是也！<br>报到——！你就是提督啊。嘿嘿，不错嘛！<br>以后也请多关照喽！来，出发吧——！"
   },
   {
+    "api_id": 553,
+    "api_name": "伊势改二"
+  },
+  {
+    "api_id": 554,
+    "api_name": "日向改二"
+  },
+  {
+    "api_id": 555,
+    "api_name": "瑞凤改二"
+  },
+  {
+    "api_id": 556,
+    "api_name": "浦风丁改"
+  },
+  {
+    "api_id": 557,
+    "api_name": "矶风乙改"
+  },
+  {
+    "api_id": 558,
+    "api_name": "滨风乙改"
+  },
+  {
+    "api_id": 559,
+    "api_name": "谷风丁改"
+  },
+  {
+    "api_id": 560,
+    "api_name": "瑞凤改二乙"
+  },
+  {
     "api_id": 561,
-    "api_name": "Samuel B.Roberts",
+    "api_name": "Samuel B. Roberts",
     "api_getmes": "我呢，是John C. Butler级护卫驱逐舰，<br>Samuel B.Roberts。快记住哦！<br>啊，太长了？那叫我萨姆也可以哦？Nice to meet you!"
   },
   {
@@ -1100,9 +2386,33 @@
     "api_getmes": "Hi! 我就是Fletcher级的USS Johnston！<br>I'm going to be a fighting ship！<br>真的会战斗到最后一发炮弹，守住一切！这次也一样！"
   },
   {
+    "api_id": 563,
+    "api_name": "卷云改二"
+  },
+  {
+    "api_id": 564,
+    "api_name": "风云改二"
+  },
+  {
     "api_id": 565,
     "api_name": "福江",
     "api_getmes": "择捉级海防舰，福江。到任！<br>司令，我是不会输的……才不会输呢！"
+  },
+  {
+    "api_id": 566,
+    "api_name": "阳炎改二"
+  },
+  {
+    "api_id": 567,
+    "api_name": "不知火改二"
+  },
+  {
+    "api_id": 568,
+    "api_name": "黑潮改二"
+  },
+  {
+    "api_id": 569,
+    "api_name": "冲波改二"
   },
   {
     "api_id": 570,
@@ -1120,6 +2430,10 @@
     "api_getmes": "我是Rodney。等了……很久吗？<br>Admiral，姐姐好像一直承蒙你关照呢？<br>不过，既然我来了，就放心交给我吧！"
   },
   {
+    "api_id": 573,
+    "api_name": "陆奥改二"
+  },
+  {
     "api_id": 574,
     "api_name": "Gotland",
     "api_getmes": "我来自北欧瑞典，是航空巡洋舰Gotland。<br>提督，请多多关照！无论是侦察任务还是水面战斗……<br>我都会用自己的方式去努力的！"
@@ -1128,6 +2442,26 @@
     "api_id": 575,
     "api_name": "Maestrale",
     "api_getmes": "Buongiorno！Maestrale级驱逐舰，<br>长女Maestrale。提督，我也请多多指教哦！<br>我会加油的～"
+  },
+  {
+    "api_id": 576,
+    "api_name": "Nelson改"
+  },
+  {
+    "api_id": 577,
+    "api_name": "Rodney改"
+  },
+  {
+    "api_id": 578,
+    "api_name": "朝霜改二"
+  },
+  {
+    "api_id": 579,
+    "api_name": "Gotland改"
+  },
+  {
+    "api_id": 580,
+    "api_name": "Maestrale改"
   },
   {
     "api_id": 581,
@@ -1155,6 +2489,18 @@
     "api_getmes": "占守级海防舰，石垣。怎么了？我脸上沾到什么了吗？<br>这样啊，那就好。对付潜艇的话……交给我吧。没错哦？"
   },
   {
+    "api_id": 586,
+    "api_name": "日进甲"
+  },
+  {
+    "api_id": 587,
+    "api_name": "海风改二"
+  },
+  {
+    "api_id": 588,
+    "api_name": "山风改二"
+  },
+  {
     "api_id": 589,
     "api_name": "L.d.S.D.d.Abruzzi",
     "api_getmes": "Buongiorno！我是诞生于意大利的新锐轻巡洋舰<br>Luigi di Savoia Duca degli Abruzzi。<br>很长对吧？直接叫我Abruzzi就可以了。提督，我和妹妹今后就请您多多指教了。"
@@ -1163,6 +2509,22 @@
     "api_id": 590,
     "api_name": "G.Garibaldi",
     "api_getmes": "Buongiorno！我是诞生于意大利的最新锐轻巡洋舰<br>Giuseppe Garibaldi。<br>嫌太长？说得也是。叫我Garibaldi就行。请多关照！"
+  },
+  {
+    "api_id": 591,
+    "api_name": "金刚改二丙"
+  },
+  {
+    "api_id": 592,
+    "api_name": "比睿改二丙"
+  },
+  {
+    "api_id": 593,
+    "api_name": "榛名改二乙"
+  },
+  {
+    "api_id": 594,
+    "api_name": "赤城改二"
   },
   {
     "api_id": 595,
@@ -1185,6 +2547,14 @@
     "api_getmes": "Aloha，提督！我就是纽约出生、夏威夷长大的Honolulu！<br>啊——Northampton也在啊！<br>这样啊！太棒了！也请多关照我哦！"
   },
   {
+    "api_id": 599,
+    "api_name": "赤城改二戊"
+  },
+  {
+    "api_id": 600,
+    "api_name": "Houston改"
+  },
+  {
     "api_id": 601,
     "api_name": "Colorado",
     "api_getmes": "Hi！我就是美国的Big 7，Colorado级战列舰一号舰，<br>USS Colorado！你是Admiral？还不错嘛。<br>给我好好跟上！回答呢？"
@@ -1203,6 +2573,26 @@
     "api_id": 604,
     "api_name": "De Ruyter",
     "api_getmes": "Hoi！你就是传闻中这支舰队的提督吧！<br>我是荷兰轻巡De Ruyter！懂了吗？懂了懂了？<br>对，我可是很不错的哦！交给我吧。"
+  },
+  {
+    "api_id": 605,
+    "api_name": "Luigi Torelli改"
+  },
+  {
+    "api_id": 606,
+    "api_name": "伊400改"
+  },
+  {
+    "api_id": 607,
+    "api_name": "伊47改"
+  },
+  {
+    "api_id": 609,
+    "api_name": "De Ruyter改"
+  },
+  {
+    "api_id": 610,
+    "api_name": "加贺改二戊"
   },
   {
     "api_id": 611,
@@ -1230,14 +2620,66 @@
     "api_getmes": "My name is Helena.<br>St. Louis级轻巡洋舰二号舰USS CL50 Helena，<br>请多指教哦！"
   },
   {
+    "api_id": 616,
+    "api_name": "御藏改"
+  },
+  {
+    "api_id": 617,
+    "api_name": "屋代改"
+  },
+  {
+    "api_id": 618,
+    "api_name": "Perth改"
+  },
+  {
+    "api_id": 619,
+    "api_name": "Grecale改"
+  },
+  {
+    "api_id": 620,
+    "api_name": "Helena改"
+  },
+  {
     "api_id": 621,
     "api_name": "神州丸",
     "api_getmes": "我是陆军特种船“神州丸”。<br>作为能够投送一体化登陆战力的真正强袭登陆舰的先驱而建造。<br>登陆作战请交给我吧。"
   },
   {
+    "api_id": 622,
+    "api_name": "夕张改二"
+  },
+  {
+    "api_id": 623,
+    "api_name": "夕张改二特"
+  },
+  {
+    "api_id": 624,
+    "api_name": "夕张改二丁"
+  },
+  {
     "api_id": 625,
     "api_name": "秋霜",
     "api_getmes": "我就是夕云级驱逐舰十八号舰“秋霜”。<br>我曾驰骋在如“秋霜烈日”般严酷的战局之中。<br>也要记得我哦，别忘了我。"
+  },
+  {
+    "api_id": 626,
+    "api_name": "神州丸改"
+  },
+  {
+    "api_id": 627,
+    "api_name": "敷波改二"
+  },
+  {
+    "api_id": 628,
+    "api_name": "Fletcher改 Mod.2"
+  },
+  {
+    "api_id": 629,
+    "api_name": "Fletcher Mk.II"
+  },
+  {
+    "api_id": 630,
+    "api_name": "Gotland andra"
   },
   {
     "api_id": 631,
@@ -1280,6 +2722,14 @@
     "api_getmes": "丁型海防舰第三〇号，我是美都。<br>请多关照。美都会尽自己所能……<br>努力守护好大家的。"
   },
   {
+    "api_id": 639,
+    "api_name": "迅鲸改"
+  },
+  {
+    "api_id": 640,
+    "api_name": "长鲸改"
+  },
+  {
     "api_id": 641,
     "api_name": "松",
     "api_getmes": "久等啦。丁型驱逐舰，松级一号舰，松！<br>没问题，随时可以出动。<br>我一定会护住大家的！交给我吧！"
@@ -1300,6 +2750,38 @@
     "api_getmes": "我是桃。丁型的偶像，不对说错了，<br>驱逐队的偶像才对？……大概？<br>啊，对。松级的四号舰。提督，请多关照啦！"
   },
   {
+    "api_id": 645,
+    "api_name": "宗谷"
+  },
+  {
+    "api_id": 646,
+    "api_name": "加贺改二护"
+  },
+  {
+    "api_id": 647,
+    "api_name": "浦波改二"
+  },
+  {
+    "api_id": 648,
+    "api_name": "秋云改二"
+  },
+  {
+    "api_id": 649,
+    "api_name": "高波改二"
+  },
+  {
+    "api_id": 650,
+    "api_name": "宗谷"
+  },
+  {
+    "api_id": 651,
+    "api_name": "丹阳"
+  },
+  {
+    "api_id": 652,
+    "api_name": "球磨改二"
+  },
+  {
     "api_id": 653,
     "api_name": "Scirocco",
     "api_getmes": "呼啊，Buongiorno～？<br>我呢，是Maestrale级驱逐舰，对，最小的那一个。<br>名字叫Scirocco。嗯，请多关照，Ciao～？"
@@ -1313,6 +2795,54 @@
     "api_id": 655,
     "api_name": "Northampton",
     "api_getmes": "Nice meeting you.<br>Northampton级一号舰，Northampton，在此报到。<br>您就是Admiral吗？让我们一起前进吧！"
+  },
+  {
+    "api_id": 656,
+    "api_name": "雪风改二"
+  },
+  {
+    "api_id": 657,
+    "api_name": "球磨改二丁"
+  },
+  {
+    "api_id": 658,
+    "api_name": "Scirocco改"
+  },
+  {
+    "api_id": 659,
+    "api_name": "Washington改"
+  },
+  {
+    "api_id": 660,
+    "api_name": "Northampton改"
+  },
+  {
+    "api_id": 662,
+    "api_name": "能代改二"
+  },
+  {
+    "api_id": 663,
+    "api_name": "矢矧改二"
+  },
+  {
+    "api_id": 665,
+    "api_name": "曙改二"
+  },
+  {
+    "api_id": 666,
+    "api_name": "矶波改二"
+  },
+  {
+    "api_id": 667,
+    "api_name": "山风改二丁"
+  },
+  {
+    "api_id": 668,
+    "api_name": "矢矧改二乙"
+  },
+  {
+    "api_id": 670,
+    "api_name": "亲潮改二"
   },
   {
     "api_id": 671,
@@ -1330,14 +2860,330 @@
     "api_getmes": "辛苦啦！我是凉波，夕云级十号舰。<br>藤波、早波，久等啦！提督，叫我凉就行。<br>今后请多关照啦！"
   },
   {
+    "api_id": 678,
+    "api_name": "日振改"
+  },
+  {
+    "api_id": 679,
+    "api_name": "大东改"
+  },
+  {
+    "api_id": 680,
+    "api_name": "滨波改"
+  },
+  {
+    "api_id": 681,
+    "api_name": "Samuel B. Roberts改"
+  },
+  {
+    "api_id": 684,
+    "api_name": "平户改"
+  },
+  {
+    "api_id": 685,
+    "api_name": "福江改"
+  },
+  {
+    "api_id": 686,
+    "api_name": "岸波改"
+  },
+  {
+    "api_id": 687,
+    "api_name": "峰云改"
+  },
+  {
+    "api_id": 688,
+    "api_name": "早波改"
+  },
+  {
+    "api_id": 689,
+    "api_name": "Johnston改"
+  },
+  {
+    "api_id": 690,
+    "api_name": "日进改"
+  },
+  {
+    "api_id": 691,
+    "api_name": "G.Garibaldi改"
+  },
+  {
+    "api_id": 692,
+    "api_name": "Fletcher改"
+  },
+  {
+    "api_id": 693,
+    "api_name": "L.d.S.D.d.Abruzzi改"
+  },
+  {
+    "api_id": 694,
+    "api_name": "雾岛改二丙"
+  },
+  {
+    "api_id": 695,
+    "api_name": "秋霜改"
+  },
+  {
+    "api_id": 696,
+    "api_name": "Atlanta改"
+  },
+  {
+    "api_id": 697,
+    "api_name": "South Dakota改"
+  },
+  {
+    "api_id": 698,
+    "api_name": "加贺改二"
+  },
+  {
     "api_id": 699,
     "api_name": "宗谷",
     "api_getmes": "我是特务舰宗谷。提督，能见到您真是我的荣幸。<br>虽然我不是战斗舰，但我一定会竭尽全力工作！<br>请多多指教！"
   },
   {
+    "api_id": 700,
+    "api_name": "薄云改"
+  },
+  {
+    "api_id": 701,
+    "api_name": "第四号海防舰改"
+  },
+  {
+    "api_id": 702,
+    "api_name": "松改"
+  },
+  {
+    "api_id": 703,
+    "api_name": "有明改"
+  },
+  {
+    "api_id": 704,
+    "api_name": "Hornet改"
+  },
+  {
+    "api_id": 705,
+    "api_name": "Sheffield改"
+  },
+  {
+    "api_id": 706,
+    "api_name": "竹改"
+  },
+  {
+    "api_id": 707,
+    "api_name": "Gambier Bay Mk.II"
+  },
+  {
+    "api_id": 708,
+    "api_name": "桃改"
+  },
+  {
+    "api_id": 709,
+    "api_name": "卷波改"
+  },
+  {
+    "api_id": 710,
+    "api_name": "凉波改"
+  },
+  {
+    "api_id": 711,
+    "api_name": "Honolulu改"
+  },
+  {
+    "api_id": 712,
+    "api_name": "第三〇号海防舰改"
+  },
+  {
+    "api_id": 713,
+    "api_name": "Victorious改"
+  },
+  {
+    "api_id": 714,
+    "api_name": "昭南改"
+  },
+  {
+    "api_id": 715,
+    "api_name": "Scamp改"
+  },
+  {
+    "api_id": 716,
+    "api_name": "梅改"
+  },
+  {
+    "api_id": 717,
+    "api_name": "山汐丸改"
+  },
+  {
+    "api_id": 718,
+    "api_name": "玉波改"
+  },
+  {
+    "api_id": 719,
+    "api_name": "伊201改"
+  },
+  {
+    "api_id": 720,
+    "api_name": "早潮改"
+  },
+  {
+    "api_id": 721,
+    "api_name": "夏云改"
+  },
+  {
+    "api_id": 722,
+    "api_name": "Brooklyn改"
+  },
+  {
+    "api_id": 723,
+    "api_name": "Ranger改"
+  },
+  {
+    "api_id": 724,
+    "api_name": "Jean Bart改"
+  },
+  {
+    "api_id": 725,
+    "api_name": "夕暮改"
+  },
+  {
+    "api_id": 726,
+    "api_name": "Heywood L.E.改"
+  },
+  {
+    "api_id": 727,
+    "api_name": "第百一号运输舰改"
+  },
+  {
+    "api_id": 728,
+    "api_name": "第二十二号海防舰改"
+  },
+  {
+    "api_id": 729,
+    "api_name": "白云改"
+  },
+  {
+    "api_id": 730,
+    "api_name": "稻木改"
+  },
+  {
+    "api_id": 731,
+    "api_name": "C.Cappellini改"
+  },
+  {
+    "api_id": 732,
+    "api_name": "Drum改"
+  },
+  {
+    "api_id": 733,
+    "api_name": "Valiant改"
+  },
+  {
+    "api_id": 734,
+    "api_name": "Phoenix改"
+  },
+  {
+    "api_id": 735,
+    "api_name": "Lexington改"
+  },
+  {
+    "api_id": 736,
+    "api_name": "榧改"
+  },
+  {
+    "api_id": 737,
+    "api_name": "Richard P.Leary改"
+  },
+  {
+    "api_id": 738,
+    "api_name": "Norge改"
+  },
+  {
+    "api_id": 739,
+    "api_name": "Eidsvold改"
+  },
+  {
+    "api_id": 740,
+    "api_name": "Glorious改"
+  },
+  {
+    "api_id": 741,
+    "api_name": "Glorious改"
+  },
+  {
+    "api_id": 742,
+    "api_name": "㭴改"
+  },
+  {
+    "api_id": 743,
+    "api_name": "长波改二补"
+  },
+  {
+    "api_id": 744,
+    "api_name": "朝霜改二补"
+  },
+  {
+    "api_id": 745,
+    "api_name": "凉波改二补"
+  },
+  {
+    "api_id": 746,
+    "api_name": "桐改"
+  },
+  {
+    "api_id": 747,
+    "api_name": "Reno改"
+  },
+  {
+    "api_id": 748,
+    "api_name": "扶桑改二补"
+  },
+  {
+    "api_id": 749,
+    "api_name": "山城改二补"
+  },
+  {
+    "api_id": 750,
+    "api_name": "由良改二侦"
+  },
+  {
+    "api_id": 751,
+    "api_name": "川内改二侦"
+  },
+  {
+    "api_id": 752,
+    "api_name": "高波改二侦"
+  },
+  {
+    "api_id": 753,
+    "api_name": "青叶改侦"
+  },
+  {
+    "api_id": 754,
+    "api_name": "伊58改哨"
+  },
+  {
+    "api_id": 755,
+    "api_name": "岚改袭"
+  },
+  {
+    "api_id": 756,
+    "api_name": "萩风改侦"
+  },
+  {
+    "api_id": 757,
+    "api_name": "五月雨改补"
+  },
+  {
     "api_id": 877,
     "api_name": "Conte di Cavour",
     "api_getmes": "Buon giorno！<br>Mi chiamo Conte di Cavour。你就是提督？<br>嗯……那好，以后就多关照啦！"
+  },
+  {
+    "api_id": 878,
+    "api_name": "Conte di Cavour改"
+  },
+  {
+    "api_id": 879,
+    "api_name": "Conte di Cavour nuovo"
   },
   {
     "api_id": 881,
@@ -1350,6 +3196,14 @@
     "api_getmes": "在水里的话……我大概是最快的……<br>潜高型三号舰，伊203。叫我……风美就好？<br>危险？说我吗？……也没那么危险啦？"
   },
   {
+    "api_id": 883,
+    "api_name": "龙凤改二戊"
+  },
+  {
+    "api_id": 884,
+    "api_name": "云鹰"
+  },
+  {
     "api_id": 885,
     "api_name": "Victorious",
     "api_getmes": "我便是Aircraft Carrier HMS Victorious。你就是提督吗？<br>好吧，就与你一同驰骋这片大海吧！"
@@ -1358,6 +3212,18 @@
     "api_id": 886,
     "api_name": "早潮",
     "api_getmes": "到！我就是阳炎级驱逐舰五号舰，早潮！<br>浦贺出生！提督！请多关照啦！<br>喂，提督！你在听吗？"
+  },
+  {
+    "api_id": 887,
+    "api_name": "伊203改"
+  },
+  {
+    "api_id": 888,
+    "api_name": "龙凤改二"
+  },
+  {
+    "api_id": 889,
+    "api_name": "云鹰改二"
   },
   {
     "api_id": 891,
@@ -1370,6 +3236,14 @@
     "api_getmes": "Are you the rumored admiral? I'm honored!<br>我就是Gato级的Drum哦。特意来见你的！"
   },
   {
+    "api_id": 893,
+    "api_name": "Janus改"
+  },
+  {
+    "api_id": 894,
+    "api_name": "凤翔改二"
+  },
+  {
     "api_id": 895,
     "api_name": "昭南",
     "api_getmes": "我是日振级海防舰三号舰，昭南。<br>提督，海上护卫任务愈发严峻了……一起加油吧。"
@@ -1380,9 +3254,17 @@
     "api_getmes": "It's lovely to meet you.<br>我就是Brooklyn级的nameship，Brooklyn！<br>怎么？你没有……意见吧！"
   },
   {
+    "api_id": 897,
+    "api_name": "Salmon改"
+  },
+  {
     "api_id": 898,
     "api_name": "第二十二号海防舰",
     "api_getmes": "我是丁型海防舰，第二十二号！<br>问怎么称呼？那就叫我“芙芙”怎么样？<br>别看我小小一只……我可是很能干的哦！"
+  },
+  {
+    "api_id": 899,
+    "api_name": "凤翔改二战"
   },
   {
     "api_id": 900,
@@ -1395,6 +3277,15 @@
     "api_getmes": "Are you alright?<br>对，我就是J级驱逐舰的首舰，Javelin。<br>给我记好了哦？……嗯！很好。"
   },
   {
+    "api_id": 902,
+    "api_name": "狭雾改二",
+    "api_getmes": "<br>"
+  },
+  {
+    "api_id": 903,
+    "api_name": "天雾改二"
+  },
+  {
     "api_id": 904,
     "api_name": "能美",
     "api_getmes": "提督，请多关照。我是海防舰能美，御藏级四号舰。<br>在丸急计划下建造整备。<br>这片大海……让我们一同航行下去吧。"
@@ -1405,9 +3296,45 @@
     "api_getmes": "提督，我是海防舰仓桥，御藏级五号舰。<br>HI船队，还有台湾方向的护卫任务，我都很努力了！<br>是的！拼尽全力！"
   },
   {
+    "api_id": 906,
+    "api_name": "Javelin改"
+  },
+  {
+    "api_id": 908,
+    "api_name": "天雾改二丁"
+  },
+  {
+    "api_id": 909,
+    "api_name": "能美改"
+  },
+  {
+    "api_id": 910,
+    "api_name": "仓桥改"
+  },
+  {
+    "api_id": 911,
+    "api_name": "大和改二"
+  },
+  {
     "api_id": 913,
     "api_name": "Maryland",
     "api_getmes": "Hi！Colorado级战列舰，二号舰，USS Maryland。<br>没错，就是Big 7哦！你就是Admiral吗？<br>唔……这样啊……"
+  },
+  {
+    "api_id": 915,
+    "api_name": "早潮改二"
+  },
+  {
+    "api_id": 916,
+    "api_name": "大和改二重"
+  },
+  {
+    "api_id": 918,
+    "api_name": "Maryland改"
+  },
+  {
+    "api_id": 920,
+    "api_name": "Samuel B. Roberts Mk.II"
   },
   {
     "api_id": 921,
@@ -1430,9 +3357,30 @@
     "api_getmes": "Nice to meet you！<br>我就是Nevada级战列舰首舰，Nevada！<br>你就是提督啊？嗯——嘛，也挺好！多指教啦！"
   },
   {
+    "api_id": 925,
+    "api_name": "Langley",
+    "api_getmes": "Independence级航空母舰，Langley！<br>啊？才不是那个Langley呢！<br>谁是运煤船啊！我的舰体底子可是新锐轻巡哦！"
+  },
+  {
+    "api_id": 926,
+    "api_name": "鹈来改"
+  },
+  {
     "api_id": 927,
     "api_name": "Valiant",
     "api_getmes": "我就是Queen Elizabeth级战列舰，Valiant。<br>没错，寓意勇敢、象征勇气本身的名字。<br>你就是……Admiral？It's so lovely meeting you."
+  },
+  {
+    "api_id": 928,
+    "api_name": "Tuscaloosa改"
+  },
+  {
+    "api_id": 929,
+    "api_name": "Nevada改"
+  },
+  {
+    "api_id": 930,
+    "api_name": "Langley改"
   },
   {
     "api_id": 931,
@@ -1460,6 +3408,26 @@
     "api_getmes": "Bonjour？Enchantée. 我是Richelieu的妹妹，<br>Jean Bart！Pardon……你在听吗？<br>算了……无所谓。"
   },
   {
+    "api_id": 936,
+    "api_name": "Nevada改 Mod.2"
+  },
+  {
+    "api_id": 937,
+    "api_name": "Indiana改"
+  },
+  {
+    "api_id": 938,
+    "api_name": "Massachusetts改"
+  },
+  {
+    "api_id": 939,
+    "api_name": "UIT-24"
+  },
+  {
+    "api_id": 940,
+    "api_name": "伊503"
+  },
+  {
     "api_id": 941,
     "api_name": "Heywood L.E.",
     "api_getmes": "My name is Heywood L.Edwards. 前来报到。<br>是啊，提督，我们一起加油吧？"
@@ -1481,8 +3449,20 @@
   },
   {
     "api_id": 945,
-    "api_name": "第百一号输送舰",
+    "api_name": "第百一号运输舰",
     "api_getmes": "第百一号型输送舰，那个，对了，叫二等输送舰更好懂对吧！<br>一号舰，第百一号输送舰！<br>虽然是战时赶造的，但我造得还挺不错的哦！嗯！"
+  },
+  {
+    "api_id": 948,
+    "api_name": "熊野丸改"
+  },
+  {
+    "api_id": 949,
+    "api_name": "平安丸改"
+  },
+  {
+    "api_id": 951,
+    "api_name": "天津风改二"
   },
   {
     "api_id": 952,
@@ -1495,9 +3475,45 @@
     "api_getmes": "提督，您辛苦了。我是练习特务舰，朝日。<br>是的，没错。从前是敷岛级战列舰。<br>不，那都是陈年旧事了。还请多多关照。"
   },
   {
+    "api_id": 954,
+    "api_name": "榛名改二丙"
+  },
+  {
+    "api_id": 955,
+    "api_name": "清霜改二"
+  },
+  {
+    "api_id": 956,
+    "api_name": "早霜改二"
+  },
+  {
+    "api_id": 957,
+    "api_name": "General Belgrano"
+  },
+  {
+    "api_id": 958,
+    "api_name": "朝日改"
+  },
+  {
+    "api_id": 959,
+    "api_name": "深雪改二"
+  },
+  {
+    "api_id": 960,
+    "api_name": "清霜改二丁"
+  },
+  {
+    "api_id": 961,
+    "api_name": "时雨改三"
+  },
+  {
     "api_id": 962,
     "api_name": "Mogador",
     "api_getmes": "Bonjour！大型高速驱逐舰，Mogador级一号舰Mogador<br>在此报到。你就是Amiral？嗯……D'accord！<br>就……交给我吧！"
+  },
+  {
+    "api_id": 963,
+    "api_name": "秋月改二"
   },
   {
     "api_id": 964,
@@ -1515,6 +3531,22 @@
     "api_getmes": "Lexington级航空母舰首舰，USS Lexington。<br>也被大家称作Lady Lex。曾配属太平洋舰队，<br>与日本空母机动部队正面对峙过。Admiral，我也请多关照了。"
   },
   {
+    "api_id": 967,
+    "api_name": "Mogador改"
+  },
+  {
+    "api_id": 968,
+    "api_name": "初月改二"
+  },
+  {
+    "api_id": 969,
+    "api_name": "Richelieu Deux"
+  },
+  {
+    "api_id": 970,
+    "api_name": "Gloire改"
+  },
+  {
     "api_id": 971,
     "api_name": "伊36",
     "api_getmes": "伊号潜艇，巡潜乙型，伊36。<br>没错，我就是产量最高、主力中的主力伊号潜艇。<br>问怎么称呼？叫我……咪姆怎么样……可以吗？"
@@ -1523,6 +3555,47 @@
     "api_id": 972,
     "api_name": "伊41",
     "api_getmes": "伊号潜艇，巡潜乙型改一二号舰，伊41，参上！<br>你就是提督吗？不知道和那位舰长比起来谁更厉害呢？<br>嘛，让我瞧瞧吧，你的指挥本事！"
+  },
+  {
+    "api_id": 973,
+    "api_name": "Thonburi",
+    "api_getmes": "很高兴认识您！<br>我就是泰王国海防战舰，Thonburi！<br>提督，今后请多多指教！"
+  },
+  {
+    "api_id": 975,
+    "api_name": "春雨改二"
+  },
+  {
+    "api_id": 976,
+    "api_name": "伊36改"
+  },
+  {
+    "api_id": 977,
+    "api_name": "伊41改"
+  },
+  {
+    "api_id": 978,
+    "api_name": "Thonburi改"
+  },
+  {
+    "api_id": 979,
+    "api_name": "稻木改二"
+  },
+  {
+    "api_id": 980,
+    "api_name": "时津风改二"
+  },
+  {
+    "api_id": 981,
+    "api_name": "藤波改二"
+  },
+  {
+    "api_id": 982,
+    "api_name": "早波改二"
+  },
+  {
+    "api_id": 983,
+    "api_name": "滨波改二"
   },
   {
     "api_id": 984,
@@ -1535,9 +3608,25 @@
     "api_getmes": "我叫Dace。认识吗？<br>不认识？这样啊，嘛怎样都无所谓。<br>你就是那个Admiral吗？哼——"
   },
   {
+    "api_id": 986,
+    "api_name": "白雪改二"
+  },
+  {
+    "api_id": 987,
+    "api_name": "初雪改二"
+  },
+  {
     "api_id": 988,
     "api_name": "南海",
     "api_getmes": "我是冷冻船南海。提督，虽然我只是一艘非常非常小的杂役船……<br>但为了能哪怕多帮上大家一点忙，我会加油的！"
+  },
+  {
+    "api_id": 989,
+    "api_name": "Wahoo改"
+  },
+  {
+    "api_id": 990,
+    "api_name": "Dace改"
   },
   {
     "api_id": 991,
@@ -1550,6 +3639,11 @@
     "api_getmes": "提督，丁型驱逐舰杉，前来报到！<br>既然我来了，舰队就已经万无一失了吧。<br>……开玩笑的啦！一直想这么说一次试试看。"
   },
   {
+    "api_id": 993,
+    "api_name": "㭴",
+    "api_getmes": "哟，提督，辛苦啦！丁型驱逐舰樫，报到！<br>啊，跟榧、杉一起，以后也请多多关照我哦！"
+  },
+  {
     "api_id": 994,
     "api_name": "榧",
     "api_getmes": "提督，辛苦您了！<br>松级……不，丁型驱逐舰，榧。虽然我还是个新人，<br>但会竭尽全力帮上您的忙的。"
@@ -1560,14 +3654,35 @@
     "api_getmes": "我是以某场悲剧为契机、日本建造的第一艘正规破冰舰，<br>名叫“大泊”。虽然我并非以战斗为目的的舰船，<br>但我会守护北方的渔业、航行，以及各位的生命。"
   },
   {
+    "api_id": 996,
+    "api_name": "野埼"
+  },
+  {
+    "api_id": 997,
+    "api_name": "杉改"
+  },
+  {
+    "api_id": 998,
+    "api_name": "Norge",
+    "api_getmes": "God morgen.<br>我乃Norge级海防战舰，Norge。<br>你就是这里的提督吧。今后就由我们一同奋战了。"
+  },
+  {
     "api_id": 999,
     "api_name": "Eidsvold",
     "api_getmes": "God dag。妾身乃海防战舰，Eidsvold。<br>原来如此……这里就是那支舰队的港口啊。<br>请多关照。"
   },
   {
+    "api_id": 1000,
+    "api_name": "大泊改"
+  },
+  {
     "api_id": 1001,
     "api_name": "Киров",
     "api_getmes": "阁下就是Адмирал吗。很好！<br>Киров级轻巡洋舰Киров。<br>我的力量也借给你们吧。请多……关照了。"
+  },
+  {
+    "api_id": 1002,
+    "api_name": "野埼改"
   },
   {
     "api_id": 1003,
@@ -1578,6 +3693,22 @@
     "api_id": 1005,
     "api_name": "Minneapolis",
     "api_getmes": "Hi！New Orleans级重巡三号舰，Minneapolis！<br>前来报到！既然有我在，就完全没问题了！<br>放心吧！嗯……怎么了？真的可以放心哦？"
+  },
+  {
+    "api_id": 1006,
+    "api_name": "Киров改"
+  },
+  {
+    "api_id": 1007,
+    "api_name": "Leonardo da Vinci"
+  },
+  {
+    "api_id": 1008,
+    "api_name": "岛根丸改"
+  },
+  {
+    "api_id": 1010,
+    "api_name": "Minneapolis改"
   },
   {
     "api_id": 1022,
@@ -1595,6 +3726,43 @@
     "api_getmes": "Hi! Essex级航空母舰，六号舰！我是Wasp！<br>你就是Admiral？还不错嘛！I kindly request you!"
   },
   {
+    "api_id": 1027,
+    "api_name": "Glorious",
+    "api_getmes": "Glorious级航空母舰，Glorious。由战列巡洋舰改装而来。<br>能够作为空母与您一同驰骋大海，同样是一种莫大的荣幸。<br>请多关照！"
+  },
+  {
+    "api_id": 1028,
+    "api_name": "Independence改"
+  },
+  {
+    "api_id": 1030,
+    "api_name": "Wasp改"
+  },
+  {
+    "api_id": 1031,
+    "api_name": "飞龙改三"
+  },
+  {
+    "api_id": 1033,
+    "api_name": "玉波改二"
+  },
+  {
+    "api_id": 1034,
+    "api_name": "凉波改二"
+  },
+  {
+    "api_id": 1035,
+    "api_name": "吹雪改三"
+  },
+  {
+    "api_id": 1036,
+    "api_name": "Independence Flight II"
+  },
+  {
+    "api_id": 1040,
+    "api_name": "吹雪改三护(六式)"
+  },
+  {
     "api_id": 1041,
     "api_name": "花月",
     "api_getmes": "我是秋月级防空驱逐舰十三号舰，花月。<br>提督，让您久等了。虽然我还有许多不足之处，<br>但这一次……希望能帮上大家的忙。"
@@ -1603,6 +3771,10 @@
     "api_id": 1044,
     "api_name": "桐",
     "api_getmes": "我是松级驱逐舰六号舰“桐”！终于在这里也见到你啦！<br>请多指教～……不过，刚才那一瞬间，你心里是不是在想<br>“好矮！”？不许说出来！说出来可是要罚款的！"
+  },
+  {
+    "api_id": 1046,
+    "api_name": "花月改"
   },
   {
     "api_id": 1051,
@@ -1620,6 +3792,22 @@
     "api_getmes": "Béarn, à votre service.<br>Mon Amiral, l'histoire m'a manqué.<br>À vous de me faire briller. 请多关照哦！"
   },
   {
+    "api_id": 1056,
+    "api_name": "Algérie改"
+  },
+  {
+    "api_id": 1058,
+    "api_name": "Vautour改"
+  },
+  {
+    "api_id": 1060,
+    "api_name": "Béarn改"
+  },
+  {
+    "api_id": 1061,
+    "api_name": "Béarn amélioration"
+  },
+  {
     "api_id": 1062,
     "api_name": "Visby",
     "api_getmes": "Hej！我是都市型驱逐舰，Visby。叫我Vis也行哦？<br>你就是传说中的提督吧。很高兴见到你。<br>请多关照！"
@@ -1630,43 +3818,3575 @@
     "api_getmes": "我是横滨出生、成长于西雅图航线的特设潜水母舰，日枝丸。<br>欢迎您前来参拜。无论是各位潜艇，还是提督大人，<br>都请在我身边尽情歇息吧。"
   },
   {
-    "api_id": 534,
-    "api_name": "神鹰",
-    "api_getmes": "Guten Tag……不对，你好。<br>我叫神鹰……那个……是航空母舰。<br>还有很多地方不太习惯，真是抱歉。但我会努力的。"
+    "api_id": 1067,
+    "api_name": "Visby改"
   },
   {
-    "api_id": 544,
-    "api_name": "Gambier Bay",
-    "api_getmes": "It's a pleasure to meet you.<br>My name is Gambier Bay……哇啊！别、别开炮！<br>呼……太、太好了！"
+    "api_id": 1070,
+    "api_name": "日枝丸改"
   },
   {
-    "api_id": 925,
-    "api_name": "Langley",
-    "api_getmes": "Independence级航空母舰，Langley！<br>啊？才不是那个Langley呢！<br>谁是运煤船啊！我的舰体底子可是新锐轻巡哦！"
+    "api_id": 1071,
+    "api_name": "北上改三"
   },
   {
-    "api_id": 973,
-    "api_name": "Thonburi",
-    "api_getmes": "很高兴认识您！<br>我就是泰王国海防战舰，Thonburi！<br>提督，今后请多多指教！"
+    "api_id": 1496,
+    "api_name": "Colorado改"
   },
   {
-    "api_id": 993,
-    "api_name": "樫",
-    "api_getmes": "哟，提督，辛苦啦！丁型驱逐舰樫，报到！<br>啊，跟榧、杉一起，以后也请多多关照我哦！"
+    "api_id": 1501,
+    "api_name": "驱逐I级"
   },
   {
-    "api_id": 998,
-    "api_name": "Norge",
-    "api_getmes": "God morgen.<br>我乃Norge级海防战舰，Norge。<br>你就是这里的提督吧。今后就由我们一同奋战了。"
+    "api_id": 1502,
+    "api_name": "驱逐RO级"
   },
   {
-    "api_id": 1027,
-    "api_name": "Glorious",
-    "api_getmes": "Glorious级航空母舰，Glorious。由战列巡洋舰改装而来。<br>能够作为空母与您一同驰骋大海，同样是一种莫大的荣幸。<br>请多关照！"
+    "api_id": 1503,
+    "api_name": "驱逐HA级"
   },
   {
-    "api_id": 902,
-    "api_name": "狭雾改二",
-    "api_getmes": "<br>"
+    "api_id": 1504,
+    "api_name": "驱逐NI级"
+  },
+  {
+    "api_id": 1505,
+    "api_name": "轻巡HO级"
+  },
+  {
+    "api_id": 1506,
+    "api_name": "轻巡HE级"
+  },
+  {
+    "api_id": 1507,
+    "api_name": "轻巡TO级"
+  },
+  {
+    "api_id": 1508,
+    "api_name": "雷巡CHI级"
+  },
+  {
+    "api_id": 1509,
+    "api_name": "重巡RI级"
+  },
+  {
+    "api_id": 1510,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1511,
+    "api_name": "战舰RU级"
+  },
+  {
+    "api_id": 1512,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1513,
+    "api_name": "运输WA级"
+  },
+  {
+    "api_id": 1514,
+    "api_name": "驱逐I级"
+  },
+  {
+    "api_id": 1515,
+    "api_name": "驱逐RO级"
+  },
+  {
+    "api_id": 1516,
+    "api_name": "驱逐HA级"
+  },
+  {
+    "api_id": 1517,
+    "api_name": "驱逐NI级"
+  },
+  {
+    "api_id": 1518,
+    "api_name": "轻巡HO级"
+  },
+  {
+    "api_id": 1519,
+    "api_name": "轻巡HE级"
+  },
+  {
+    "api_id": 1520,
+    "api_name": "轻巡TO级"
+  },
+  {
+    "api_id": 1521,
+    "api_name": "雷巡CHI级"
+  },
+  {
+    "api_id": 1522,
+    "api_name": "重巡RI级"
+  },
+  {
+    "api_id": 1523,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1524,
+    "api_name": "战舰RU级"
+  },
+  {
+    "api_id": 1525,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1526,
+    "api_name": "运输WA级"
+  },
+  {
+    "api_id": 1527,
+    "api_name": "重巡RI级"
+  },
+  {
+    "api_id": 1528,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1529,
+    "api_name": "战舰RU级"
+  },
+  {
+    "api_id": 1530,
+    "api_name": "潜艇KA级"
+  },
+  {
+    "api_id": 1531,
+    "api_name": "潜艇YO级"
+  },
+  {
+    "api_id": 1532,
+    "api_name": "潜艇KA级"
+  },
+  {
+    "api_id": 1533,
+    "api_name": "潜艇YO级"
+  },
+  {
+    "api_id": 1534,
+    "api_name": "潜艇KA级"
+  },
+  {
+    "api_id": 1535,
+    "api_name": "潜艇YO级"
+  },
+  {
+    "api_id": 1536,
+    "api_name": "漂浮要塞"
+  },
+  {
+    "api_id": 1537,
+    "api_name": "漂浮要塞"
+  },
+  {
+    "api_id": 1538,
+    "api_name": "漂浮要塞"
+  },
+  {
+    "api_id": 1539,
+    "api_name": "泊地栖鬼"
+  },
+  {
+    "api_id": 1540,
+    "api_name": "泊地栖姬"
+  },
+  {
+    "api_id": 1541,
+    "api_name": "战舰TA级"
+  },
+  {
+    "api_id": 1542,
+    "api_name": "战舰TA级"
+  },
+  {
+    "api_id": 1543,
+    "api_name": "战舰TA级"
+  },
+  {
+    "api_id": 1544,
+    "api_name": "装甲空母鬼"
+  },
+  {
+    "api_id": 1545,
+    "api_name": "装甲空母姬"
+  },
+  {
+    "api_id": 1546,
+    "api_name": "南方栖鬼"
+  },
+  {
+    "api_id": 1547,
+    "api_name": "南方栖战鬼"
+  },
+  {
+    "api_id": 1548,
+    "api_name": "南方栖战姬"
+  },
+  {
+    "api_id": 1549,
+    "api_name": "护卫要塞"
+  },
+  {
+    "api_id": 1550,
+    "api_name": "护卫要塞"
+  },
+  {
+    "api_id": 1551,
+    "api_name": "护卫要塞"
+  },
+  {
+    "api_id": 1552,
+    "api_name": "驱逐RO级"
+  },
+  {
+    "api_id": 1553,
+    "api_name": "驱逐HA级"
+  },
+  {
+    "api_id": 1554,
+    "api_name": "轻巡HO级"
+  },
+  {
+    "api_id": 1555,
+    "api_name": "轻巡HE级"
+  },
+  {
+    "api_id": 1556,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1557,
+    "api_name": "战舰栖姬"
+  },
+  {
+    "api_id": 1558,
+    "api_name": "运输WA级"
+  },
+  {
+    "api_id": 1559,
+    "api_name": "雷巡CHI级"
+  },
+  {
+    "api_id": 1560,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1561,
+    "api_name": "战舰RE级"
+  },
+  {
+    "api_id": 1562,
+    "api_name": "战舰RE级"
+  },
+  {
+    "api_id": 1564,
+    "api_name": "驱逐I级"
+  },
+  {
+    "api_id": 1565,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1566,
+    "api_name": "重巡RI级改"
+  },
+  {
+    "api_id": 1567,
+    "api_name": "战舰RU级改"
+  },
+  {
+    "api_id": 1570,
+    "api_name": "潜艇SO级"
+  },
+  {
+    "api_id": 1571,
+    "api_name": "潜艇SO级"
+  },
+  {
+    "api_id": 1572,
+    "api_name": "潜艇SO级"
+  },
+  {
+    "api_id": 1573,
+    "api_name": "港湾栖姬"
+  },
+  {
+    "api_id": 1574,
+    "api_name": "离岛栖鬼"
+  },
+  {
+    "api_id": 1575,
+    "api_name": "驱逐I级后期型"
+  },
+  {
+    "api_id": 1576,
+    "api_name": "驱逐RO级后期型"
+  },
+  {
+    "api_id": 1577,
+    "api_name": "驱逐HA级后期型"
+  },
+  {
+    "api_id": 1578,
+    "api_name": "驱逐NI级后期型"
+  },
+  {
+    "api_id": 1579,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1581,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1582,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1583,
+    "api_name": "中间栖姬"
+  },
+  {
+    "api_id": 1584,
+    "api_name": "中间栖姬"
+  },
+  {
+    "api_id": 1585,
+    "api_name": "空母栖鬼"
+  },
+  {
+    "api_id": 1586,
+    "api_name": "空母栖姬"
+  },
+  {
+    "api_id": 1587,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1588,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1589,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1590,
+    "api_name": "北方栖姬"
+  },
+  {
+    "api_id": 1591,
+    "api_name": "轻巡TSU级"
+  },
+  {
+    "api_id": 1592,
+    "api_name": "轻巡TSU级"
+  },
+  {
+    "api_id": 1594,
+    "api_name": "重巡NE级"
+  },
+  {
+    "api_id": 1595,
+    "api_name": "重巡NE级"
+  },
+  {
+    "api_id": 1597,
+    "api_name": "驱逐栖姬"
+  },
+  {
+    "api_id": 1598,
+    "api_name": "驱逐栖姬"
+  },
+  {
+    "api_id": 1599,
+    "api_name": "空母水鬼"
+  },
+  {
+    "api_id": 1600,
+    "api_name": "空母水鬼"
+  },
+  {
+    "api_id": 1601,
+    "api_name": "轻巡鬼"
+  },
+  {
+    "api_id": 1602,
+    "api_name": "轻巡鬼"
+  },
+  {
+    "api_id": 1603,
+    "api_name": "战舰水鬼"
+  },
+  {
+    "api_id": 1604,
+    "api_name": "战舰水鬼"
+  },
+  {
+    "api_id": 1605,
+    "api_name": "港湾水鬼"
+  },
+  {
+    "api_id": 1606,
+    "api_name": "港湾水鬼"
+  },
+  {
+    "api_id": 1607,
+    "api_name": "港湾水鬼"
+  },
+  {
+    "api_id": 1608,
+    "api_name": "港湾水鬼"
+  },
+  {
+    "api_id": 1609,
+    "api_name": "泊地水鬼"
+  },
+  {
+    "api_id": 1610,
+    "api_name": "泊地水鬼"
+  },
+  {
+    "api_id": 1611,
+    "api_name": "泊地水鬼"
+  },
+  {
+    "api_id": 1612,
+    "api_name": "泊地水鬼"
+  },
+  {
+    "api_id": 1613,
+    "api_name": "港湾栖姬"
+  },
+  {
+    "api_id": 1614,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1615,
+    "api_name": "空母WO级"
+  },
+  {
+    "api_id": 1616,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1617,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1618,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1619,
+    "api_name": "空母栖鬼"
+  },
+  {
+    "api_id": 1620,
+    "api_name": "空母栖姬"
+  },
+  {
+    "api_id": 1621,
+    "api_name": "驱逐I级后期型"
+  },
+  {
+    "api_id": 1622,
+    "api_name": "驱逐RO级后期型"
+  },
+  {
+    "api_id": 1623,
+    "api_name": "驱逐HA级后期型"
+  },
+  {
+    "api_id": 1624,
+    "api_name": "驱逐NI级后期型"
+  },
+  {
+    "api_id": 1625,
+    "api_name": "水母栖姬"
+  },
+  {
+    "api_id": 1626,
+    "api_name": "水母栖姬"
+  },
+  {
+    "api_id": 1627,
+    "api_name": "水母栖姬"
+  },
+  {
+    "api_id": 1628,
+    "api_name": "防空栖姬"
+  },
+  {
+    "api_id": 1629,
+    "api_name": "防空栖姬"
+  },
+  {
+    "api_id": 1630,
+    "api_name": "防空栖姬"
+  },
+  {
+    "api_id": 1631,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1632,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1633,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1634,
+    "api_name": "离岛栖鬼"
+  },
+  {
+    "api_id": 1635,
+    "api_name": "离岛栖鬼"
+  },
+  {
+    "api_id": 1636,
+    "api_name": "离岛栖鬼"
+  },
+  {
+    "api_id": 1637,
+    "api_name": "PT小鬼群"
+  },
+  {
+    "api_id": 1638,
+    "api_name": "PT小鬼群"
+  },
+  {
+    "api_id": 1639,
+    "api_name": "PT小鬼群"
+  },
+  {
+    "api_id": 1640,
+    "api_name": "PT小鬼群"
+  },
+  {
+    "api_id": 1641,
+    "api_name": "轻巡栖姬"
+  },
+  {
+    "api_id": 1642,
+    "api_name": "轻巡栖姬"
+  },
+  {
+    "api_id": 1643,
+    "api_name": "轻巡栖姬"
+  },
+  {
+    "api_id": 1644,
+    "api_name": "潜艇栖姬"
+  },
+  {
+    "api_id": 1645,
+    "api_name": "潜艇栖姬"
+  },
+  {
+    "api_id": 1646,
+    "api_name": "潜艇栖姬"
+  },
+  {
+    "api_id": 1647,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1648,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1649,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1650,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1651,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1652,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1653,
+    "api_name": "集积地栖姬"
+  },
+  {
+    "api_id": 1654,
+    "api_name": "集积地栖姬"
+  },
+  {
+    "api_id": 1655,
+    "api_name": "集积地栖姬"
+  },
+  {
+    "api_id": 1656,
+    "api_name": "集积地栖姬-坏"
+  },
+  {
+    "api_id": 1657,
+    "api_name": "集积地栖姬-坏"
+  },
+  {
+    "api_id": 1658,
+    "api_name": "集积地栖姬-坏"
+  },
+  {
+    "api_id": 1659,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1660,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1661,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1662,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1663,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1664,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1665,
+    "api_name": "炮台小鬼"
+  },
+  {
+    "api_id": 1666,
+    "api_name": "炮台小鬼"
+  },
+  {
+    "api_id": 1667,
+    "api_name": "炮台小鬼"
+  },
+  {
+    "api_id": 1668,
+    "api_name": "离岛栖姬"
+  },
+  {
+    "api_id": 1669,
+    "api_name": "离岛栖姬"
+  },
+  {
+    "api_id": 1670,
+    "api_name": "离岛栖姬"
+  },
+  {
+    "api_id": 1671,
+    "api_name": "离岛栖姬"
+  },
+  {
+    "api_id": 1672,
+    "api_name": "离岛栖姬"
+  },
+  {
+    "api_id": 1673,
+    "api_name": "驱逐古鬼"
+  },
+  {
+    "api_id": 1674,
+    "api_name": "驱逐古鬼"
+  },
+  {
+    "api_id": 1675,
+    "api_name": "驱逐古鬼"
+  },
+  {
+    "api_id": 1676,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1677,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1678,
+    "api_name": "驱逐水鬼"
+  },
+  {
+    "api_id": 1679,
+    "api_name": "彼岸花栖姬"
+  },
+  {
+    "api_id": 1680,
+    "api_name": "彼岸花栖姬"
+  },
+  {
+    "api_id": 1681,
+    "api_name": "彼岸花栖姬"
+  },
+  {
+    "api_id": 1682,
+    "api_name": "彼岸花栖姬"
+  },
+  {
+    "api_id": 1683,
+    "api_name": "彼岸花栖姬"
+  },
+  {
+    "api_id": 1684,
+    "api_name": "中枢栖姬"
+  },
+  {
+    "api_id": 1685,
+    "api_name": "中枢栖姬"
+  },
+  {
+    "api_id": 1686,
+    "api_name": "中枢栖姬"
+  },
+  {
+    "api_id": 1687,
+    "api_name": "中枢栖姬-坏"
+  },
+  {
+    "api_id": 1688,
+    "api_name": "中枢栖姬-坏"
+  },
+  {
+    "api_id": 1689,
+    "api_name": "中枢栖姬-坏"
+  },
+  {
+    "api_id": 1690,
+    "api_name": "驱逐古姬"
+  },
+  {
+    "api_id": 1691,
+    "api_name": "驱逐古姬"
+  },
+  {
+    "api_id": 1692,
+    "api_name": "驱逐古姬"
+  },
+  {
+    "api_id": 1693,
+    "api_name": "潜艇夏姬"
+  },
+  {
+    "api_id": 1694,
+    "api_name": "潜艇夏姬"
+  },
+  {
+    "api_id": 1695,
+    "api_name": "潜艇夏姬"
+  },
+  {
+    "api_id": 1696,
+    "api_name": "战舰夏姬"
+  },
+  {
+    "api_id": 1697,
+    "api_name": "战舰夏姬"
+  },
+  {
+    "api_id": 1698,
+    "api_name": "战舰夏姬"
+  },
+  {
+    "api_id": 1699,
+    "api_name": "港湾夏栖姬"
+  },
+  {
+    "api_id": 1700,
+    "api_name": "港湾夏栖姬"
+  },
+  {
+    "api_id": 1701,
+    "api_name": "港湾夏栖姬"
+  },
+  {
+    "api_id": 1702,
+    "api_name": "港湾夏栖姬-坏"
+  },
+  {
+    "api_id": 1703,
+    "api_name": "港湾夏栖姬-坏"
+  },
+  {
+    "api_id": 1704,
+    "api_name": "港湾夏栖姬-坏"
+  },
+  {
+    "api_id": 1705,
+    "api_name": "重巡夏姬"
+  },
+  {
+    "api_id": 1706,
+    "api_name": "重巡夏姬"
+  },
+  {
+    "api_id": 1707,
+    "api_name": "重巡夏姬"
+  },
+  {
+    "api_id": 1708,
+    "api_name": "水母水姬"
+  },
+  {
+    "api_id": 1709,
+    "api_name": "水母水姬"
+  },
+  {
+    "api_id": 1710,
+    "api_name": "水母水姬"
+  },
+  {
+    "api_id": 1711,
+    "api_name": "深海海月姬"
+  },
+  {
+    "api_id": 1712,
+    "api_name": "深海海月姬"
+  },
+  {
+    "api_id": 1713,
+    "api_name": "深海海月姬"
+  },
+  {
+    "api_id": 1714,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1715,
+    "api_name": "空母WO级改"
+  },
+  {
+    "api_id": 1716,
+    "api_name": "深海双子栖姬"
+  },
+  {
+    "api_id": 1717,
+    "api_name": "深海双子栖姬"
+  },
+  {
+    "api_id": 1718,
+    "api_name": "深海双子栖姬"
+  },
+  {
+    "api_id": 1719,
+    "api_name": "深海双子栖姬-坏"
+  },
+  {
+    "api_id": 1720,
+    "api_name": "深海双子栖姬-坏"
+  },
+  {
+    "api_id": 1721,
+    "api_name": "深海双子栖姬-坏"
+  },
+  {
+    "api_id": 1722,
+    "api_name": "护卫栖姬"
+  },
+  {
+    "api_id": 1723,
+    "api_name": "护卫栖姬"
+  },
+  {
+    "api_id": 1724,
+    "api_name": "护卫栖姬"
+  },
+  {
+    "api_id": 1725,
+    "api_name": "北端登陆姬"
+  },
+  {
+    "api_id": 1726,
+    "api_name": "北端登陆姬"
+  },
+  {
+    "api_id": 1727,
+    "api_name": "北端登陆姬"
+  },
+  {
+    "api_id": 1728,
+    "api_name": "北方水姬"
+  },
+  {
+    "api_id": 1729,
+    "api_name": "北方水姬"
+  },
+  {
+    "api_id": 1730,
+    "api_name": "北方水姬"
+  },
+  {
+    "api_id": 1731,
+    "api_name": "北方水姬-坏"
+  },
+  {
+    "api_id": 1732,
+    "api_name": "北方水姬-坏"
+  },
+  {
+    "api_id": 1733,
+    "api_name": "北方水姬-坏"
+  },
+  {
+    "api_id": 1734,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1735,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1736,
+    "api_name": "潜艇新栖姬"
+  },
+  {
+    "api_id": 1737,
+    "api_name": "潜艇新栖姬"
+  },
+  {
+    "api_id": 1738,
+    "api_name": "潜艇新栖姬"
+  },
+  {
+    "api_id": 1739,
+    "api_name": "驱逐NA级"
+  },
+  {
+    "api_id": 1740,
+    "api_name": "驱逐NA级"
+  },
+  {
+    "api_id": 1741,
+    "api_name": "驱逐NA级"
+  },
+  {
+    "api_id": 1742,
+    "api_name": "驱逐NA级后期型"
+  },
+  {
+    "api_id": 1743,
+    "api_name": "驱逐NA级后期型"
+  },
+  {
+    "api_id": 1744,
+    "api_name": "驱逐NA级后期型"
+  },
+  {
+    "api_id": 1745,
+    "api_name": "战舰法栖姬"
+  },
+  {
+    "api_id": 1746,
+    "api_name": "战舰法栖姬"
+  },
+  {
+    "api_id": 1747,
+    "api_name": "战舰法栖姬"
+  },
+  {
+    "api_id": 1748,
+    "api_name": "战舰法栖姬-坏"
+  },
+  {
+    "api_id": 1749,
+    "api_name": "战舰法栖姬-坏"
+  },
+  {
+    "api_id": 1750,
+    "api_name": "战舰法栖姬-坏"
+  },
+  {
+    "api_id": 1751,
+    "api_name": "空母夏鬼"
+  },
+  {
+    "api_id": 1752,
+    "api_name": "空母夏姬"
+  },
+  {
+    "api_id": 1753,
+    "api_name": "集积地夏姬"
+  },
+  {
+    "api_id": 1754,
+    "api_name": "集积地夏姬"
+  },
+  {
+    "api_id": 1755,
+    "api_name": "欧洲栖姬"
+  },
+  {
+    "api_id": 1756,
+    "api_name": "欧洲栖姬"
+  },
+  {
+    "api_id": 1757,
+    "api_name": "欧洲栖姬"
+  },
+  {
+    "api_id": 1758,
+    "api_name": "欧洲栖姬-坏"
+  },
+  {
+    "api_id": 1759,
+    "api_name": "欧洲栖姬-坏"
+  },
+  {
+    "api_id": 1760,
+    "api_name": "欧洲栖姬-坏"
+  },
+  {
+    "api_id": 1761,
+    "api_name": "重巡NE级"
+  },
+  {
+    "api_id": 1762,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1763,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1764,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1765,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1766,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1767,
+    "api_name": "海峡夜栖姬"
+  },
+  {
+    "api_id": 1768,
+    "api_name": "海峡夜栖姬"
+  },
+  {
+    "api_id": 1769,
+    "api_name": "海峡夜栖姬"
+  },
+  {
+    "api_id": 1770,
+    "api_name": "海峡夜栖姬-坏"
+  },
+  {
+    "api_id": 1771,
+    "api_name": "海峡夜栖姬-坏"
+  },
+  {
+    "api_id": 1772,
+    "api_name": "海峡夜栖姬-坏"
+  },
+  {
+    "api_id": 1773,
+    "api_name": "防空埋护姬"
+  },
+  {
+    "api_id": 1774,
+    "api_name": "防空埋护姬"
+  },
+  {
+    "api_id": 1775,
+    "api_name": "防空埋护姬"
+  },
+  {
+    "api_id": 1776,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1777,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 1778,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1779,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1780,
+    "api_name": "轻母NU级改"
+  },
+  {
+    "api_id": 1781,
+    "api_name": "空母栖姬"
+  },
+  {
+    "api_id": 1782,
+    "api_name": "空母栖姬"
+  },
+  {
+    "api_id": 1783,
+    "api_name": "护卫栖水姬"
+  },
+  {
+    "api_id": 1784,
+    "api_name": "护卫栖水姬"
+  },
+  {
+    "api_id": 1785,
+    "api_name": "护卫栖水姬"
+  },
+  {
+    "api_id": 1786,
+    "api_name": "护卫栖水姬-坏"
+  },
+  {
+    "api_id": 1787,
+    "api_name": "护卫栖水姬-坏"
+  },
+  {
+    "api_id": 1788,
+    "api_name": "护卫栖水姬-坏"
+  },
+  {
+    "api_id": 1789,
+    "api_name": "潜艇新栖姬"
+  },
+  {
+    "api_id": 1790,
+    "api_name": "战舰栖姬改"
+  },
+  {
+    "api_id": 1791,
+    "api_name": "战舰栖姬改"
+  },
+  {
+    "api_id": 1792,
+    "api_name": "战舰栖姬改"
+  },
+  {
+    "api_id": 1793,
+    "api_name": "战舰水鬼改"
+  },
+  {
+    "api_id": 1794,
+    "api_name": "战舰水鬼改"
+  },
+  {
+    "api_id": 1795,
+    "api_name": "战舰水鬼改"
+  },
+  {
+    "api_id": 1796,
+    "api_name": "战舰水鬼改-坏"
+  },
+  {
+    "api_id": 1797,
+    "api_name": "战舰水鬼改-坏"
+  },
+  {
+    "api_id": 1798,
+    "api_name": "战舰水鬼改-坏"
+  },
+  {
+    "api_id": 1799,
+    "api_name": "深海鹤栖姬"
+  },
+  {
+    "api_id": 1800,
+    "api_name": "深海鹤栖姬"
+  },
+  {
+    "api_id": 1801,
+    "api_name": "深海鹤栖姬"
+  },
+  {
+    "api_id": 1802,
+    "api_name": "深海鹤栖姬-坏"
+  },
+  {
+    "api_id": 1803,
+    "api_name": "深海鹤栖姬-坏"
+  },
+  {
+    "api_id": 1804,
+    "api_name": "深海鹤栖姬-坏"
+  },
+  {
+    "api_id": 1805,
+    "api_name": "潜艇新栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1806,
+    "api_name": "潜艇新栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1807,
+    "api_name": "潜艇新栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1808,
+    "api_name": "潜艇新栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1809,
+    "api_name": "集积地栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1810,
+    "api_name": "集积地栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1811,
+    "api_name": "集积地栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1812,
+    "api_name": "集积地栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 1813,
+    "api_name": "集积地栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 1814,
+    "api_name": "集积地栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 1815,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1816,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1817,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1818,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1819,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1820,
+    "api_name": "泊地水鬼 度假 Mode"
+  },
+  {
+    "api_id": 1821,
+    "api_name": "护卫独还姬"
+  },
+  {
+    "api_id": 1822,
+    "api_name": "护卫独还姬"
+  },
+  {
+    "api_id": 1823,
+    "api_name": "护卫独还姬"
+  },
+  {
+    "api_id": 1824,
+    "api_name": "护卫独还姬-坏"
+  },
+  {
+    "api_id": 1825,
+    "api_name": "护卫独还姬-坏"
+  },
+  {
+    "api_id": 1826,
+    "api_name": "护卫独还姬-坏"
+  },
+  {
+    "api_id": 1827,
+    "api_name": "船渠栖姬"
+  },
+  {
+    "api_id": 1828,
+    "api_name": "船渠栖姬"
+  },
+  {
+    "api_id": 1829,
+    "api_name": "船渠栖姬"
+  },
+  {
+    "api_id": 1830,
+    "api_name": "船渠栖姬-坏"
+  },
+  {
+    "api_id": 1831,
+    "api_name": "船渠栖姬-坏"
+  },
+  {
+    "api_id": 1832,
+    "api_name": "船渠栖姬-坏"
+  },
+  {
+    "api_id": 1834,
+    "api_name": "战舰法栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1835,
+    "api_name": "战舰法栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1836,
+    "api_name": "战舰法栖姬 度假 Mode"
+  },
+  {
+    "api_id": 1837,
+    "api_name": "战舰佛栖姬-坏 假日mode"
+  },
+  {
+    "api_id": 1838,
+    "api_name": "战舰佛栖姬-坏 假日mode"
+  },
+  {
+    "api_id": 1839,
+    "api_name": "战舰佛栖姬-坏 假日mode"
+  },
+  {
+    "api_id": 1840,
+    "api_name": "欧洲水姬"
+  },
+  {
+    "api_id": 1841,
+    "api_name": "欧洲水姬"
+  },
+  {
+    "api_id": 1842,
+    "api_name": "欧洲水姬"
+  },
+  {
+    "api_id": 1843,
+    "api_name": "欧洲水姬-坏"
+  },
+  {
+    "api_id": 1844,
+    "api_name": "欧洲水姬-坏"
+  },
+  {
+    "api_id": 1845,
+    "api_name": "欧洲水姬-坏"
+  },
+  {
+    "api_id": 1846,
+    "api_name": "深海雨云姬"
+  },
+  {
+    "api_id": 1847,
+    "api_name": "深海雨云姬"
+  },
+  {
+    "api_id": 1848,
+    "api_name": "深海雨云姬"
+  },
+  {
+    "api_id": 1849,
+    "api_name": "深海雨云姬-坏"
+  },
+  {
+    "api_id": 1850,
+    "api_name": "深海雨云姬-坏"
+  },
+  {
+    "api_id": 1851,
+    "api_name": "深海雨云姬-坏"
+  },
+  {
+    "api_id": 1852,
+    "api_name": "深海Sun栖姬"
+  },
+  {
+    "api_id": 1853,
+    "api_name": "深海Sun栖姬"
+  },
+  {
+    "api_id": 1854,
+    "api_name": "深海Sun栖姬"
+  },
+  {
+    "api_id": 1855,
+    "api_name": "深海Sun栖姬-坏"
+  },
+  {
+    "api_id": 1856,
+    "api_name": "深海Sun栖姬-坏"
+  },
+  {
+    "api_id": 1857,
+    "api_name": "深海Sun栖姬-坏"
+  },
+  {
+    "api_id": 1858,
+    "api_name": "驱逐NI级改"
+  },
+  {
+    "api_id": 1859,
+    "api_name": "驱逐NI级改后期型"
+  },
+  {
+    "api_id": 1860,
+    "api_name": "驱逐NI级改后期型"
+  },
+  {
+    "api_id": 1861,
+    "api_name": "驱逐NI级改后期型"
+  },
+  {
+    "api_id": 1862,
+    "api_name": "轻巡TSU级"
+  },
+  {
+    "api_id": 1863,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1864,
+    "api_name": "重巡栖姬"
+  },
+  {
+    "api_id": 1865,
+    "api_name": "北方栖妹"
+  },
+  {
+    "api_id": 1866,
+    "api_name": "北方栖妹"
+  },
+  {
+    "api_id": 1867,
+    "api_name": "北方栖妹"
+  },
+  {
+    "api_id": 1868,
+    "api_name": "北方栖妹-坏"
+  },
+  {
+    "api_id": 1869,
+    "api_name": "北方栖妹-坏"
+  },
+  {
+    "api_id": 1870,
+    "api_name": "北方栖妹-坏"
+  },
+  {
+    "api_id": 1871,
+    "api_name": "太平洋深海栖姬"
+  },
+  {
+    "api_id": 1872,
+    "api_name": "太平洋深海栖姬"
+  },
+  {
+    "api_id": 1873,
+    "api_name": "太平洋深海栖姬"
+  },
+  {
+    "api_id": 1874,
+    "api_name": "太平洋深海栖姬-坏"
+  },
+  {
+    "api_id": 1875,
+    "api_name": "太平洋深海栖姬-坏"
+  },
+  {
+    "api_id": 1876,
+    "api_name": "太平洋深海栖姬-坏"
+  },
+  {
+    "api_id": 1877,
+    "api_name": "深海地中海栖姬"
+  },
+  {
+    "api_id": 1878,
+    "api_name": "深海地中海栖姬"
+  },
+  {
+    "api_id": 1879,
+    "api_name": "深海地中海栖姬"
+  },
+  {
+    "api_id": 1880,
+    "api_name": "深海地中海栖姬-坏"
+  },
+  {
+    "api_id": 1881,
+    "api_name": "深海地中海栖姬-坏"
+  },
+  {
+    "api_id": 1882,
+    "api_name": "深海地中海栖姬-坏"
+  },
+  {
+    "api_id": 1883,
+    "api_name": "安齐奥近海栖姫"
+  },
+  {
+    "api_id": 1884,
+    "api_name": "安齐奥近海栖姫"
+  },
+  {
+    "api_id": 1885,
+    "api_name": "安齐奥近海栖姫"
+  },
+  {
+    "api_id": 1886,
+    "api_name": "安齐奥近海栖姫-坏"
+  },
+  {
+    "api_id": 1887,
+    "api_name": "安齐奥近海栖姫-坏"
+  },
+  {
+    "api_id": 1888,
+    "api_name": "安齐奥近海栖姫-坏"
+  },
+  {
+    "api_id": 1889,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1890,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1891,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1892,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1893,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1894,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 1895,
+    "api_name": "重巡NE级改"
+  },
+  {
+    "api_id": 1896,
+    "api_name": "重巡NE级改"
+  },
+  {
+    "api_id": 1897,
+    "api_name": "重巡NE级改"
+  },
+  {
+    "api_id": 1898,
+    "api_name": "巴达维亚近海"
+  },
+  {
+    "api_id": 1899,
+    "api_name": "巴达维亚近海"
+  },
+  {
+    "api_id": 1900,
+    "api_name": "巴达维亚近海"
+  },
+  {
+    "api_id": 1901,
+    "api_name": "巴达维亚近海-坏"
+  },
+  {
+    "api_id": 1902,
+    "api_name": "巴达维亚近海-坏"
+  },
+  {
+    "api_id": 1903,
+    "api_name": "巴达维亚近海-坏"
+  },
+  {
+    "api_id": 1904,
+    "api_name": "轻巡HE级改"
+  },
+  {
+    "api_id": 1905,
+    "api_name": "轻巡HE级改"
+  },
+  {
+    "api_id": 1906,
+    "api_name": "空母栖姬改"
+  },
+  {
+    "api_id": 1907,
+    "api_name": "空母栖姬改"
+  },
+  {
+    "api_id": 1908,
+    "api_name": "空母栖姬改"
+  },
+  {
+    "api_id": 1909,
+    "api_name": "防空巡栖姬"
+  },
+  {
+    "api_id": 1910,
+    "api_name": "防空巡栖姬"
+  },
+  {
+    "api_id": 1911,
+    "api_name": "防空巡栖姬"
+  },
+  {
+    "api_id": 1912,
+    "api_name": "防空巡栖姬-坏"
+  },
+  {
+    "api_id": 1913,
+    "api_name": "防空巡栖姬-坏"
+  },
+  {
+    "api_id": 1914,
+    "api_name": "防空巡栖姬-坏"
+  },
+  {
+    "api_id": 1915,
+    "api_name": "潜艇栖姬改"
+  },
+  {
+    "api_id": 1916,
+    "api_name": "潜艇栖姬改"
+  },
+  {
+    "api_id": 1917,
+    "api_name": "潜艇栖姬改"
+  },
+  {
+    "api_id": 1918,
+    "api_name": "潜艇栖姬改-坏"
+  },
+  {
+    "api_id": 1919,
+    "api_name": "潜艇栖姬改-坏"
+  },
+  {
+    "api_id": 1920,
+    "api_name": "潜艇栖姬改-坏"
+  },
+  {
+    "api_id": 1921,
+    "api_name": "集积地栖姬II"
+  },
+  {
+    "api_id": 1922,
+    "api_name": "集积地栖姬II"
+  },
+  {
+    "api_id": 1923,
+    "api_name": "集积地栖姬II"
+  },
+  {
+    "api_id": 1924,
+    "api_name": "集积地栖姬II-坏"
+  },
+  {
+    "api_id": 1925,
+    "api_name": "集积地栖姬II-坏"
+  },
+  {
+    "api_id": 1926,
+    "api_name": "集积地栖姬II-坏"
+  },
+  {
+    "api_id": 1927,
+    "api_name": "深海千岛栖姬"
+  },
+  {
+    "api_id": 1928,
+    "api_name": "深海千岛栖姬"
+  },
+  {
+    "api_id": 1929,
+    "api_name": "深海千岛栖姬"
+  },
+  {
+    "api_id": 1930,
+    "api_name": "深海千岛栖姬-坏"
+  },
+  {
+    "api_id": 1931,
+    "api_name": "深海千岛栖姬-坏"
+  },
+  {
+    "api_id": 1932,
+    "api_name": "深海千岛栖姬-坏"
+  },
+  {
+    "api_id": 1933,
+    "api_name": "集积地栖姬II 夏季登陆mode"
+  },
+  {
+    "api_id": 1934,
+    "api_name": "集积地栖姬II 夏季登陆mode"
+  },
+  {
+    "api_id": 1935,
+    "api_name": "集积地栖姬II 夏季登陆mode"
+  },
+  {
+    "api_id": 1936,
+    "api_name": "集积地栖姬II 夏季登陆mode-坏"
+  },
+  {
+    "api_id": 1937,
+    "api_name": "集积地栖姬II 夏季登陆mode-坏"
+  },
+  {
+    "api_id": 1938,
+    "api_name": "集积地栖姬II 夏季登陆mode-坏"
+  },
+  {
+    "api_id": 1939,
+    "api_name": "五岛近海海底姬"
+  },
+  {
+    "api_id": 1940,
+    "api_name": "五岛近海海底姬"
+  },
+  {
+    "api_id": 1941,
+    "api_name": "五岛近海海底姬"
+  },
+  {
+    "api_id": 1942,
+    "api_name": "五岛近海海底姬-坏"
+  },
+  {
+    "api_id": 1943,
+    "api_name": "五岛近海海底姬-坏"
+  },
+  {
+    "api_id": 1944,
+    "api_name": "五岛近海海底姬-坏"
+  },
+  {
+    "api_id": 1945,
+    "api_name": "驱逐林栖姬"
+  },
+  {
+    "api_id": 1946,
+    "api_name": "驱逐林栖姬"
+  },
+  {
+    "api_id": 1947,
+    "api_name": "驱逐林栖姬"
+  },
+  {
+    "api_id": 1948,
+    "api_name": "驱逐林栖姬-坏"
+  },
+  {
+    "api_id": 1949,
+    "api_name": "驱逐林栖姬-坏"
+  },
+  {
+    "api_id": 1950,
+    "api_name": "驱逐林栖姬-坏"
+  },
+  {
+    "api_id": 1951,
+    "api_name": "驱逐NA级后期型II"
+  },
+  {
+    "api_id": 1952,
+    "api_name": "驱逐NA级后期型II"
+  },
+  {
+    "api_id": 1953,
+    "api_name": "重巡NE级改 夏日mode"
+  },
+  {
+    "api_id": 1954,
+    "api_name": "重巡NE级改 夏日mode"
+  },
+  {
+    "api_id": 1955,
+    "api_name": "重巡NE级改 夏日mode"
+  },
+  {
+    "api_id": 1956,
+    "api_name": "重巡NE级改II 夏日mode"
+  },
+  {
+    "api_id": 1957,
+    "api_name": "轻巡栖姬II"
+  },
+  {
+    "api_id": 1958,
+    "api_name": "轻巡栖姬II"
+  },
+  {
+    "api_id": 1959,
+    "api_name": "轻巡栖姬II"
+  },
+  {
+    "api_id": 1960,
+    "api_name": "轻巡栖姬II"
+  },
+  {
+    "api_id": 1961,
+    "api_name": "空母夏姬"
+  },
+  {
+    "api_id": 1962,
+    "api_name": "空母夏姬"
+  },
+  {
+    "api_id": 1963,
+    "api_name": "空母夏姬"
+  },
+  {
+    "api_id": 1964,
+    "api_name": "空母夏姬II"
+  },
+  {
+    "api_id": 1965,
+    "api_name": "南方战舰新栖姬"
+  },
+  {
+    "api_id": 1966,
+    "api_name": "南方战舰新栖姬"
+  },
+  {
+    "api_id": 1967,
+    "api_name": "南方战舰新栖姬"
+  },
+  {
+    "api_id": 1968,
+    "api_name": "南方战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1969,
+    "api_name": "南方战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1970,
+    "api_name": "南方战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1971,
+    "api_name": "南太平洋空母栖姬"
+  },
+  {
+    "api_id": 1972,
+    "api_name": "南太平洋空母栖姬"
+  },
+  {
+    "api_id": 1973,
+    "api_name": "南太平洋空母栖姬"
+  },
+  {
+    "api_id": 1974,
+    "api_name": "南太平洋空母栖姬-坏"
+  },
+  {
+    "api_id": 1975,
+    "api_name": "南太平洋空母栖姬-坏"
+  },
+  {
+    "api_id": 1976,
+    "api_name": "南太平洋空母栖姬-坏"
+  },
+  {
+    "api_id": 1977,
+    "api_name": "潜艇夏姬II"
+  },
+  {
+    "api_id": 1978,
+    "api_name": "潜艇夏姬II"
+  },
+  {
+    "api_id": 1979,
+    "api_name": "战舰新栖姬"
+  },
+  {
+    "api_id": 1980,
+    "api_name": "战舰新栖姬"
+  },
+  {
+    "api_id": 1981,
+    "api_name": "战舰新栖姬"
+  },
+  {
+    "api_id": 1982,
+    "api_name": "战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1983,
+    "api_name": "战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1984,
+    "api_name": "战舰新栖姬-坏"
+  },
+  {
+    "api_id": 1985,
+    "api_name": "潜艇栖姬改II"
+  },
+  {
+    "api_id": 1986,
+    "api_name": "潜艇栖姬改II"
+  },
+  {
+    "api_id": 1987,
+    "api_name": "潜艇栖姬改II"
+  },
+  {
+    "api_id": 1988,
+    "api_name": "深海竹栖姬"
+  },
+  {
+    "api_id": 1989,
+    "api_name": "深海竹栖姬"
+  },
+  {
+    "api_id": 1990,
+    "api_name": "深海竹栖姬"
+  },
+  {
+    "api_id": 1991,
+    "api_name": "深海竹栖姬-坏"
+  },
+  {
+    "api_id": 1992,
+    "api_name": "深海竹栖姬-坏"
+  },
+  {
+    "api_id": 1993,
+    "api_name": "深海竹栖姬-坏"
+  },
+  {
+    "api_id": 1994,
+    "api_name": "集积地栖姬II"
+  },
+  {
+    "api_id": 1995,
+    "api_name": "集积地栖姬II-坏"
+  },
+  {
+    "api_id": 1996,
+    "api_name": "潜艇栖姬改II"
+  },
+  {
+    "api_id": 1997,
+    "api_name": "空母栖姬改"
+  },
+  {
+    "api_id": 1998,
+    "api_name": "轻巡TO级"
+  },
+  {
+    "api_id": 1999,
+    "api_name": "重巡RI级II"
+  },
+  {
+    "api_id": 2000,
+    "api_name": "隆加近海重巡栖姬"
+  },
+  {
+    "api_id": 2001,
+    "api_name": "隆加近海重巡栖姬"
+  },
+  {
+    "api_id": 2002,
+    "api_name": "隆加近海重巡栖姬"
+  },
+  {
+    "api_id": 2003,
+    "api_name": "隆加近海重巡栖姬-坏"
+  },
+  {
+    "api_id": 2004,
+    "api_name": "隆加近海重巡栖姬-坏"
+  },
+  {
+    "api_id": 2005,
+    "api_name": "隆加近海重巡栖姬-坏"
+  },
+  {
+    "api_id": 2006,
+    "api_name": "轻巡新栖姬"
+  },
+  {
+    "api_id": 2007,
+    "api_name": "轻巡新栖姬"
+  },
+  {
+    "api_id": 2008,
+    "api_name": "轻巡新栖姬"
+  },
+  {
+    "api_id": 2009,
+    "api_name": "轻巡新栖姬-坏"
+  },
+  {
+    "api_id": 2010,
+    "api_name": "轻巡新栖姬-坏"
+  },
+  {
+    "api_id": 2011,
+    "api_name": "轻巡新栖姬-坏"
+  },
+  {
+    "api_id": 2012,
+    "api_name": "轻巡TO级"
+  },
+  {
+    "api_id": 2013,
+    "api_name": "运输WA级II"
+  },
+  {
+    "api_id": 2014,
+    "api_name": "运输WA级II"
+  },
+  {
+    "api_id": 2015,
+    "api_name": "集积地栖姬II 度假 Mode"
+  },
+  {
+    "api_id": 2016,
+    "api_name": "集积地栖姬II 度假 Mode"
+  },
+  {
+    "api_id": 2017,
+    "api_name": "集积地栖姬II 度假 Mode"
+  },
+  {
+    "api_id": 2018,
+    "api_name": "集积地栖姬II 度假 Mode"
+  },
+  {
+    "api_id": 2019,
+    "api_name": "集积地栖姬II 度假 Mode-坏"
+  },
+  {
+    "api_id": 2020,
+    "api_name": "集积地栖姬II 度假 Mode-坏"
+  },
+  {
+    "api_id": 2021,
+    "api_name": "集积地栖姬II 度假 Mode-坏"
+  },
+  {
+    "api_id": 2022,
+    "api_name": "集积地栖姬II 度假 Mode-坏"
+  },
+  {
+    "api_id": 2023,
+    "api_name": "港湾夏栖姬II"
+  },
+  {
+    "api_id": 2024,
+    "api_name": "港湾夏栖姬II"
+  },
+  {
+    "api_id": 2025,
+    "api_name": "港湾夏栖姬II"
+  },
+  {
+    "api_id": 2026,
+    "api_name": "港湾夏栖姬II-坏"
+  },
+  {
+    "api_id": 2027,
+    "api_name": "港湾夏栖姬II-坏"
+  },
+  {
+    "api_id": 2028,
+    "api_name": "港湾夏栖姬II-坏"
+  },
+  {
+    "api_id": 2029,
+    "api_name": "地中海弩级水姬"
+  },
+  {
+    "api_id": 2030,
+    "api_name": "地中海弩级水姬"
+  },
+  {
+    "api_id": 2031,
+    "api_name": "地中海弩级水姬"
+  },
+  {
+    "api_id": 2032,
+    "api_name": "地中海弩级水姬-坏"
+  },
+  {
+    "api_id": 2033,
+    "api_name": "地中海弩级水姬-坏"
+  },
+  {
+    "api_id": 2034,
+    "api_name": "地中海弩级水姬-坏"
+  },
+  {
+    "api_id": 2035,
+    "api_name": "深海地中海栖姬 度假 Mode"
+  },
+  {
+    "api_id": 2036,
+    "api_name": "深海地中海栖姬 度假 Mode"
+  },
+  {
+    "api_id": 2037,
+    "api_name": "深海地中海栖姬 度假 Mode"
+  },
+  {
+    "api_id": 2038,
+    "api_name": "深海地中海栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2039,
+    "api_name": "深海地中海栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2040,
+    "api_name": "深海地中海栖姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2041,
+    "api_name": "欧洲装甲空母栖姬"
+  },
+  {
+    "api_id": 2042,
+    "api_name": "欧洲装甲空母栖姬"
+  },
+  {
+    "api_id": 2043,
+    "api_name": "欧洲装甲空母栖姬"
+  },
+  {
+    "api_id": 2044,
+    "api_name": "欧洲装甲空母栖姬-坏"
+  },
+  {
+    "api_id": 2045,
+    "api_name": "欧洲装甲空母栖姬-坏"
+  },
+  {
+    "api_id": 2046,
+    "api_name": "欧洲装甲空母栖姬-坏"
+  },
+  {
+    "api_id": 2047,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 2048,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 2049,
+    "api_name": "潜艇新栖姬"
+  },
+  {
+    "api_id": 2050,
+    "api_name": "驱逐NA级(量产型)"
+  },
+  {
+    "api_id": 2051,
+    "api_name": "驱逐NA级(量产型)"
+  },
+  {
+    "api_id": 2052,
+    "api_name": "驱逐NA级(量产型)"
+  },
+  {
+    "api_id": 2053,
+    "api_name": "潜艇鲛水鬼"
+  },
+  {
+    "api_id": 2054,
+    "api_name": "潜艇鲛水鬼"
+  },
+  {
+    "api_id": 2055,
+    "api_name": "潜艇鲛水鬼"
+  },
+  {
+    "api_id": 2056,
+    "api_name": "潜艇鲛水鬼-坏"
+  },
+  {
+    "api_id": 2057,
+    "api_name": "潜艇鲛水鬼-坏"
+  },
+  {
+    "api_id": 2058,
+    "api_name": "潜艇鲛水鬼-坏"
+  },
+  {
+    "api_id": 2059,
+    "api_name": "HI船队栖姬"
+  },
+  {
+    "api_id": 2060,
+    "api_name": "HI船队栖姬"
+  },
+  {
+    "api_id": 2061,
+    "api_name": "HI船队栖姬-坏"
+  },
+  {
+    "api_id": 2062,
+    "api_name": "HI船队栖姬-坏"
+  },
+  {
+    "api_id": 2063,
+    "api_name": "深海梅栖姬"
+  },
+  {
+    "api_id": 2064,
+    "api_name": "深海梅栖姬"
+  },
+  {
+    "api_id": 2065,
+    "api_name": "深海梅栖姬"
+  },
+  {
+    "api_id": 2066,
+    "api_name": "深海梅栖姬-坏"
+  },
+  {
+    "api_id": 2067,
+    "api_name": "深海梅栖姬-坏"
+  },
+  {
+    "api_id": 2068,
+    "api_name": "深海梅栖姬-坏"
+  },
+  {
+    "api_id": 2069,
+    "api_name": "横滨岸壁栖姬"
+  },
+  {
+    "api_id": 2070,
+    "api_name": "横滨岸壁栖姬"
+  },
+  {
+    "api_id": 2071,
+    "api_name": "横滨岸壁栖姬-坏"
+  },
+  {
+    "api_id": 2072,
+    "api_name": "横滨岸壁栖姬-坏"
+  },
+  {
+    "api_id": 2073,
+    "api_name": "深海玉栖姬"
+  },
+  {
+    "api_id": 2074,
+    "api_name": "深海玉栖姬"
+  },
+  {
+    "api_id": 2075,
+    "api_name": "深海玉栖姬-坏"
+  },
+  {
+    "api_id": 2076,
+    "api_name": "深海玉栖姬-坏"
+  },
+  {
+    "api_id": 2077,
+    "api_name": "超重爆飞机场姬"
+  },
+  {
+    "api_id": 2078,
+    "api_name": "超重爆飞机场姬"
+  },
+  {
+    "api_id": 2079,
+    "api_name": "超重爆飞机场姬"
+  },
+  {
+    "api_id": 2080,
+    "api_name": "防空埋护冬姬"
+  },
+  {
+    "api_id": 2081,
+    "api_name": "防空埋护冬姬"
+  },
+  {
+    "api_id": 2082,
+    "api_name": "防空埋护冬姬-坏"
+  },
+  {
+    "api_id": 2083,
+    "api_name": "防空埋护冬姬-坏"
+  },
+  {
+    "api_id": 2084,
+    "api_name": "集积地栖姬III"
+  },
+  {
+    "api_id": 2085,
+    "api_name": "集积地栖姬III-坏"
+  },
+  {
+    "api_id": 2086,
+    "api_name": "集积地栖姬III"
+  },
+  {
+    "api_id": 2087,
+    "api_name": "集积地栖姬III-坏"
+  },
+  {
+    "api_id": 2088,
+    "api_name": "集积地栖姬III"
+  },
+  {
+    "api_id": 2089,
+    "api_name": "集积地栖姬III-坏"
+  },
+  {
+    "api_id": 2090,
+    "api_name": "重巡NE级改"
+  },
+  {
+    "api_id": 2091,
+    "api_name": "飞机场姬(配备哨戒机)"
+  },
+  {
+    "api_id": 2092,
+    "api_name": "飞机场姬(配备哨戒机)"
+  },
+  {
+    "api_id": 2093,
+    "api_name": "飞机场姬(配备哨戒机)"
+  },
+  {
+    "api_id": 2094,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 2095,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 2096,
+    "api_name": "飞机场姬"
+  },
+  {
+    "api_id": 2097,
+    "api_name": "外南洋驱逐栖姬"
+  },
+  {
+    "api_id": 2098,
+    "api_name": "外南洋驱逐栖姬"
+  },
+  {
+    "api_id": 2099,
+    "api_name": "外南洋驱逐栖姬-坏"
+  },
+  {
+    "api_id": 2100,
+    "api_name": "外南洋驱逐栖姬-坏"
+  },
+  {
+    "api_id": 2101,
+    "api_name": "轻母NU级II"
+  },
+  {
+    "api_id": 2102,
+    "api_name": "轻母NU级II"
+  },
+  {
+    "api_id": 2103,
+    "api_name": "轻母NU级II"
+  },
+  {
+    "api_id": 2104,
+    "api_name": "轻母NU级II"
+  },
+  {
+    "api_id": 2105,
+    "api_name": "空母栖姬II"
+  },
+  {
+    "api_id": 2106,
+    "api_name": "空母栖姬II"
+  },
+  {
+    "api_id": 2107,
+    "api_name": "空母栖姬II"
+  },
+  {
+    "api_id": 2108,
+    "api_name": "空母栖姬II"
+  },
+  {
+    "api_id": 2109,
+    "api_name": "近代化战舰栖姬"
+  },
+  {
+    "api_id": 2110,
+    "api_name": "近代化战舰栖姬"
+  },
+  {
+    "api_id": 2111,
+    "api_name": "近代化战舰栖姬"
+  },
+  {
+    "api_id": 2112,
+    "api_name": "近代化战舰栖姬-坏"
+  },
+  {
+    "api_id": 2113,
+    "api_name": "近代化战舰栖姬-坏"
+  },
+  {
+    "api_id": 2114,
+    "api_name": "近代化战舰栖姬-坏"
+  },
+  {
+    "api_id": 2115,
+    "api_name": "空母WO级改II"
+  },
+  {
+    "api_id": 2116,
+    "api_name": "空母WO级改II"
+  },
+  {
+    "api_id": 2117,
+    "api_name": "空母夏姬II"
+  },
+  {
+    "api_id": 2118,
+    "api_name": "空母夏姬II"
+  },
+  {
+    "api_id": 2119,
+    "api_name": "空母夏姬II"
+  },
+  {
+    "api_id": 2120,
+    "api_name": "高速轻空母水鬼"
+  },
+  {
+    "api_id": 2121,
+    "api_name": "高速轻空母水鬼"
+  },
+  {
+    "api_id": 2122,
+    "api_name": "高速轻空母水鬼"
+  },
+  {
+    "api_id": 2123,
+    "api_name": "高速轻空母水鬼-坏"
+  },
+  {
+    "api_id": 2124,
+    "api_name": "高速轻空母水鬼-坏"
+  },
+  {
+    "api_id": 2125,
+    "api_name": "高速轻空母水鬼-坏"
+  },
+  {
+    "api_id": 2126,
+    "api_name": "试作空母姬 度假 Mode"
+  },
+  {
+    "api_id": 2127,
+    "api_name": "试作空母姬 度假 Mode"
+  },
+  {
+    "api_id": 2128,
+    "api_name": "试作空母姬 度假 Mode"
+  },
+  {
+    "api_id": 2129,
+    "api_name": "试作空母姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2130,
+    "api_name": "试作空母姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2131,
+    "api_name": "试作空母姬 度假 Mode-坏"
+  },
+  {
+    "api_id": 2132,
+    "api_name": "战舰未完栖姬"
+  },
+  {
+    "api_id": 2133,
+    "api_name": "战舰未完栖姬"
+  },
+  {
+    "api_id": 2134,
+    "api_name": "战舰未完栖姬"
+  },
+  {
+    "api_id": 2135,
+    "api_name": "战舰未完栖姬-坏"
+  },
+  {
+    "api_id": 2136,
+    "api_name": "战舰未完栖姬-坏"
+  },
+  {
+    "api_id": 2137,
+    "api_name": "战舰未完栖姬-坏"
+  },
+  {
+    "api_id": 2138,
+    "api_name": "集积地栖姬III 度假 Mode"
+  },
+  {
+    "api_id": 2139,
+    "api_name": "集积地栖姬III 度假 Mode-坏"
+  },
+  {
+    "api_id": 2140,
+    "api_name": "集积地栖姬III 度假 Mode"
+  },
+  {
+    "api_id": 2141,
+    "api_name": "集积地栖姬III 度假 Mode-坏"
+  },
+  {
+    "api_id": 2142,
+    "api_name": "集积地栖姬III 度假 Mode"
+  },
+  {
+    "api_id": 2143,
+    "api_name": "集积地栖姬III 度假 Mode-坏"
+  },
+  {
+    "api_id": 2144,
+    "api_name": "集积地栖姬III 度假 Mode"
+  },
+  {
+    "api_id": 2145,
+    "api_name": "集积地栖姬III 度假 Mode-坏"
+  },
+  {
+    "api_id": 2146,
+    "api_name": "战标船改装栖姬"
+  },
+  {
+    "api_id": 2147,
+    "api_name": "战标船改装栖姬"
+  },
+  {
+    "api_id": 2148,
+    "api_name": "战标船改装栖姬"
+  },
+  {
+    "api_id": 2149,
+    "api_name": "战标船改装栖姬-坏"
+  },
+  {
+    "api_id": 2150,
+    "api_name": "战标船改装栖姬-坏"
+  },
+  {
+    "api_id": 2151,
+    "api_name": "战标船改装栖姬-坏"
+  },
+  {
+    "api_id": 2152,
+    "api_name": "深海重巡水姬"
+  },
+  {
+    "api_id": 2153,
+    "api_name": "深海重巡水姬"
+  },
+  {
+    "api_id": 2154,
+    "api_name": "深海重巡水姬"
+  },
+  {
+    "api_id": 2155,
+    "api_name": "深海重巡水姬-坏"
+  },
+  {
+    "api_id": 2156,
+    "api_name": "深海重巡水姬-坏"
+  },
+  {
+    "api_id": 2157,
+    "api_name": "深海重巡水姬-坏"
+  },
+  {
+    "api_id": 2158,
+    "api_name": "深海坐礁登陆姬"
+  },
+  {
+    "api_id": 2159,
+    "api_name": "深海坐礁登陆姬"
+  },
+  {
+    "api_id": 2160,
+    "api_name": "深海坐礁登陆姬"
+  },
+  {
+    "api_id": 2161,
+    "api_name": "深海坐礁登陆姬-坏"
+  },
+  {
+    "api_id": 2162,
+    "api_name": "深海坐礁登陆姬-坏"
+  },
+  {
+    "api_id": 2163,
+    "api_name": "深海坐礁登陆姬-坏"
+  },
+  {
+    "api_id": 2164,
+    "api_name": "集积地栖姬IV"
+  },
+  {
+    "api_id": 2165,
+    "api_name": "集积地栖姬IV-坏"
+  },
+  {
+    "api_id": 2166,
+    "api_name": "集积地栖姬IV"
+  },
+  {
+    "api_id": 2167,
+    "api_name": "集积地栖姬IV-坏"
+  },
+  {
+    "api_id": 2168,
+    "api_name": "集积地栖姬IV"
+  },
+  {
+    "api_id": 2169,
+    "api_name": "集积地栖姬IV-坏"
+  },
+  {
+    "api_id": 2170,
+    "api_name": "集积地栖姬IV"
+  },
+  {
+    "api_id": 2171,
+    "api_name": "集积地栖姬IV-坏"
+  },
+  {
+    "api_id": 2172,
+    "api_name": "深海钏路近海栖云姬"
+  },
+  {
+    "api_id": 2173,
+    "api_name": "深海钏路近海栖云姬"
+  },
+  {
+    "api_id": 2174,
+    "api_name": "深海钏路近海栖云姬"
+  },
+  {
+    "api_id": 2175,
+    "api_name": "深海钏路近海栖云姬-坏"
+  },
+  {
+    "api_id": 2176,
+    "api_name": "深海钏路近海栖云姬-坏"
+  },
+  {
+    "api_id": 2177,
+    "api_name": "深海钏路近海栖云姬-坏"
+  },
+  {
+    "api_id": 2178,
+    "api_name": "堡垒小鬼"
+  },
+  {
+    "api_id": 2179,
+    "api_name": "堡垒小鬼"
+  },
+  {
+    "api_id": 2180,
+    "api_name": "对空小鬼"
+  },
+  {
+    "api_id": 2181,
+    "api_name": "对空小鬼"
+  },
+  {
+    "api_id": 2182,
+    "api_name": "标准型战舰栖姬"
+  },
+  {
+    "api_id": 2183,
+    "api_name": "标准型战舰栖姬"
+  },
+  {
+    "api_id": 2184,
+    "api_name": "标准型战舰栖姬"
+  },
+  {
+    "api_id": 2185,
+    "api_name": "标准型战舰栖姬-坏"
+  },
+  {
+    "api_id": 2186,
+    "api_name": "标准型战舰栖姬-坏"
+  },
+  {
+    "api_id": 2187,
+    "api_name": "标准型战舰栖姬-坏"
+  },
+  {
+    "api_id": 2188,
+    "api_name": "堡垒要塞栖姬"
+  },
+  {
+    "api_id": 2189,
+    "api_name": "堡垒要塞栖姬"
+  },
+  {
+    "api_id": 2190,
+    "api_name": "堡垒要塞栖姬-坏"
+  },
+  {
+    "api_id": 2191,
+    "api_name": "堡垒要塞栖姬-坏"
+  },
+  {
+    "api_id": 2192,
+    "api_name": "Schnellboot小鬼群"
+  },
+  {
+    "api_id": 2193,
+    "api_name": "Schnellboot小鬼群"
+  },
+  {
+    "api_id": 2194,
+    "api_name": "Schnellboot小鬼群"
+  },
+  {
+    "api_id": 2196,
+    "api_name": "堡垒小鬼"
+  },
+  {
+    "api_id": 2197,
+    "api_name": "堡垒小鬼"
+  },
+  {
+    "api_id": 2198,
+    "api_name": "欧洲妹姬"
+  },
+  {
+    "api_id": 2199,
+    "api_name": "欧洲妹姬"
+  },
+  {
+    "api_id": 2200,
+    "api_name": "欧洲妹姬"
+  },
+  {
+    "api_id": 2201,
+    "api_name": "欧洲妹姬-坏"
+  },
+  {
+    "api_id": 2202,
+    "api_name": "欧洲妹姬-坏"
+  },
+  {
+    "api_id": 2203,
+    "api_name": "欧洲妹姬-坏"
+  },
+  {
+    "api_id": 2204,
+    "api_name": "美驱逐栖姬"
+  },
+  {
+    "api_id": 2205,
+    "api_name": "美驱逐栖姬"
+  },
+  {
+    "api_id": 2206,
+    "api_name": "美驱逐栖姬"
+  },
+  {
+    "api_id": 2207,
+    "api_name": "美驱逐栖姬-坏"
+  },
+  {
+    "api_id": 2208,
+    "api_name": "美驱逐栖姬-坏"
+  },
+  {
+    "api_id": 2209,
+    "api_name": "美驱逐栖姬-坏"
+  },
+  {
+    "api_id": 2210,
+    "api_name": "环礁空母泊地栖姬"
+  },
+  {
+    "api_id": 2211,
+    "api_name": "环礁空母泊地栖姬"
+  },
+  {
+    "api_id": 2212,
+    "api_name": "环礁空母泊地栖姬"
+  },
+  {
+    "api_id": 2213,
+    "api_name": "环礁空母泊地栖姬-坏"
+  },
+  {
+    "api_id": 2214,
+    "api_name": "环礁空母泊地栖姬-坏"
+  },
+  {
+    "api_id": 2215,
+    "api_name": "环礁空母泊地栖姬-坏"
+  },
+  {
+    "api_id": 2216,
+    "api_name": "美驱逐栖姬 Mass-Produced Model"
+  },
+  {
+    "api_id": 2217,
+    "api_name": "美驱逐栖姬 Mass-Produced Model"
+  },
+  {
+    "api_id": 2218,
+    "api_name": "美驱逐栖姬 Mass-Produced Model"
+  },
+  {
+    "api_id": 2219,
+    "api_name": "美驱逐栖姬 Mass-Produced Model-坏"
+  },
+  {
+    "api_id": 2220,
+    "api_name": "美驱逐栖姬 Mass-Produced Model-坏"
+  },
+  {
+    "api_id": 2221,
+    "api_name": "美驱逐栖姬 Mass-Produced Model-坏"
+  },
+  {
+    "api_id": 2222,
+    "api_name": "新量产空母栖姬"
+  },
+  {
+    "api_id": 2223,
+    "api_name": "新量产空母栖姬"
+  },
+  {
+    "api_id": 2224,
+    "api_name": "新量产空母栖姬"
+  },
+  {
+    "api_id": 2225,
+    "api_name": "新量产空母栖姬-坏"
+  },
+  {
+    "api_id": 2226,
+    "api_name": "新量产空母栖姬-坏"
+  },
+  {
+    "api_id": 2227,
+    "api_name": "新量产空母栖姬-坏"
+  },
+  {
+    "api_id": 2228,
+    "api_name": "深海伊号水姬"
+  },
+  {
+    "api_id": 2229,
+    "api_name": "深海伊号水姬"
+  },
+  {
+    "api_id": 2230,
+    "api_name": "深海伊号水姬"
+  },
+  {
+    "api_id": 2231,
+    "api_name": "深海伊号水姬-坏"
+  },
+  {
+    "api_id": 2232,
+    "api_name": "深海伊号水姬-坏"
+  },
+  {
+    "api_id": 2233,
+    "api_name": "深海伊号水姬-坏"
+  },
+  {
+    "api_id": 2234,
+    "api_name": "飞机场夏姬"
+  },
+  {
+    "api_id": 2235,
+    "api_name": "飞机场夏姬"
+  },
+  {
+    "api_id": 2236,
+    "api_name": "飞机场夏姬"
+  },
+  {
+    "api_id": 2237,
+    "api_name": "轻巡法栖姬"
+  },
+  {
+    "api_id": 2238,
+    "api_name": "轻巡法栖姬"
+  },
+  {
+    "api_id": 2239,
+    "api_name": "轻巡法栖姬"
+  },
+  {
+    "api_id": 2240,
+    "api_name": "轻巡法栖姬-坏"
+  },
+  {
+    "api_id": 2241,
+    "api_name": "轻巡法栖姬-坏"
+  },
+  {
+    "api_id": 2242,
+    "api_name": "轻巡法栖姬-坏"
+  },
+  {
+    "api_id": 2243,
+    "api_name": "港湾栖姬 假日mode"
+  },
+  {
+    "api_id": 2244,
+    "api_name": "港湾栖姬 假日mode"
+  },
+  {
+    "api_id": 2245,
+    "api_name": "港湾栖姬 假日mode-坏"
+  },
+  {
+    "api_id": 2246,
+    "api_name": "港湾栖姬 假日mode-坏"
+  },
+  {
+    "api_id": 2247,
+    "api_name": "太平洋飞机场姬"
+  },
+  {
+    "api_id": 2248,
+    "api_name": "太平洋飞机场姬"
+  },
+  {
+    "api_id": 2249,
+    "api_name": "太平洋飞机场姬"
+  },
+  {
+    "api_id": 2250,
+    "api_name": "集积地栖姬V 度假 Mode"
+  },
+  {
+    "api_id": 2251,
+    "api_name": "集积地栖姬V 度假 Mode-坏"
+  },
+  {
+    "api_id": 2252,
+    "api_name": "集积地栖姬V 度假 Mode"
+  },
+  {
+    "api_id": 2253,
+    "api_name": "集积地栖姬V 度假 Mode-坏"
+  },
+  {
+    "api_id": 2254,
+    "api_name": "集积地栖姬V 度假 Mode"
+  },
+  {
+    "api_id": 2255,
+    "api_name": "集积地栖姬V 度假 Mode-坏"
+  },
+  {
+    "api_id": 2256,
+    "api_name": "深海珊瑚海水鬼"
+  },
+  {
+    "api_id": 2257,
+    "api_name": "深海珊瑚海水鬼"
+  },
+  {
+    "api_id": 2258,
+    "api_name": "深海珊瑚海水鬼"
+  },
+  {
+    "api_id": 2259,
+    "api_name": "深海珊瑚海水鬼-坏"
+  },
+  {
+    "api_id": 2260,
+    "api_name": "深海珊瑚海水鬼-坏"
+  },
+  {
+    "api_id": 2261,
+    "api_name": "深海珊瑚海水鬼-坏"
+  },
+  {
+    "api_id": 2262,
+    "api_name": "驱逐RA级(初期型)"
+  },
+  {
+    "api_id": 2263,
+    "api_name": "驱逐RA级"
+  },
+  {
+    "api_id": 2264,
+    "api_name": "驱逐RA级"
+  },
+  {
+    "api_id": 2265,
+    "api_name": "驱逐RA级(初期型)-坏"
+  },
+  {
+    "api_id": 2266,
+    "api_name": "驱逐RA级-坏"
+  },
+  {
+    "api_id": 2267,
+    "api_name": "驱逐RA级-坏"
+  },
+  {
+    "api_id": 2268,
+    "api_name": "运输WA级II(登陆中)"
+  },
+  {
+    "api_id": 2269,
+    "api_name": "运输WA级II(登陆中)"
+  },
+  {
+    "api_id": 2270,
+    "api_name": "驱逐RA级(初期型)"
+  },
+  {
+    "api_id": 2271,
+    "api_name": "驱逐RA级"
+  },
+  {
+    "api_id": 2272,
+    "api_name": "驱逐RA级"
+  },
+  {
+    "api_id": 2273,
+    "api_name": "驱逐RA级(初期型)-坏"
+  },
+  {
+    "api_id": 2274,
+    "api_name": "驱逐RA级-坏"
+  },
+  {
+    "api_id": 2275,
+    "api_name": "驱逐RA级-坏"
+  },
+  {
+    "api_id": 2276,
+    "api_name": "潜艇䲠水鬼"
+  },
+  {
+    "api_id": 2277,
+    "api_name": "潜艇䲠水鬼"
+  },
+  {
+    "api_id": 2278,
+    "api_name": "潜艇䲠水鬼"
+  },
+  {
+    "api_id": 2279,
+    "api_name": "潜艇䲠水鬼-坏"
+  },
+  {
+    "api_id": 2280,
+    "api_name": "潜艇䲠水鬼-坏"
+  },
+  {
+    "api_id": 2281,
+    "api_name": "潜艇䲠水鬼-坏"
+  },
+  {
+    "api_id": 2282,
+    "api_name": "条约外巡洋舰水姬"
+  },
+  {
+    "api_id": 2283,
+    "api_name": "条约外巡洋舰水姬"
+  },
+  {
+    "api_id": 2284,
+    "api_name": "条约外巡洋舰水姬"
+  },
+  {
+    "api_id": 2285,
+    "api_name": "条约外巡洋舰水姬-坏"
+  },
+  {
+    "api_id": 2286,
+    "api_name": "条约外巡洋舰水姬-坏"
+  },
+  {
+    "api_id": 2287,
+    "api_name": "条约外巡洋舰水姬-坏"
+  },
+  {
+    "api_id": 2288,
+    "api_name": "驱逐RA级γ(初期型)"
+  },
+  {
+    "api_id": 2289,
+    "api_name": "驱逐RA级γ"
+  },
+  {
+    "api_id": 2290,
+    "api_name": "驱逐RA级γ"
+  },
+  {
+    "api_id": 2291,
+    "api_name": "驱逐RA级δ(初期型)"
+  },
+  {
+    "api_id": 2292,
+    "api_name": "驱逐RA级δ"
+  },
+  {
+    "api_id": 2293,
+    "api_name": "驱逐RA级δ"
+  },
+  {
+    "api_id": 2294,
+    "api_name": "驱逐RA级ζ"
+  },
+  {
+    "api_id": 2295,
+    "api_name": "驱逐RA级ζ"
+  },
+  {
+    "api_id": 2296,
+    "api_name": "驱逐RA级ζ"
+  },
+  {
+    "api_id": 2297,
+    "api_name": "驱逐RA级ζ-坏"
+  },
+  {
+    "api_id": 2298,
+    "api_name": "驱逐RA级ζ-坏"
+  },
+  {
+    "api_id": 2299,
+    "api_name": "驱逐RA级ζ-坏"
+  },
+  {
+    "api_id": 2300,
+    "api_name": "轻巡新栖姬"
+  },
+  {
+    "api_id": 2301,
+    "api_name": "集积地栖姬改"
+  },
+  {
+    "api_id": 2302,
+    "api_name": "集积地栖姬改"
+  },
+  {
+    "api_id": 2303,
+    "api_name": "集积地栖姬改"
+  },
+  {
+    "api_id": 2304,
+    "api_name": "集积地栖姬改-坏"
+  },
+  {
+    "api_id": 2305,
+    "api_name": "集积地栖姬改-坏"
+  },
+  {
+    "api_id": 2306,
+    "api_name": "集积地栖姬改-坏"
+  },
+  {
+    "api_id": 2307,
+    "api_name": "飞机场栖姬"
+  },
+  {
+    "api_id": 2308,
+    "api_name": "飞机场栖姬"
+  },
+  {
+    "api_id": 2309,
+    "api_name": "飞机场栖姬"
+  },
+  {
+    "api_id": 2310,
+    "api_name": "轻母NU级"
+  },
+  {
+    "api_id": 2311,
+    "api_name": "重巡新栖姬"
+  },
+  {
+    "api_id": 2312,
+    "api_name": "重巡新栖姬"
+  },
+  {
+    "api_id": 2313,
+    "api_name": "重巡新栖姬"
+  },
+  {
+    "api_id": 2314,
+    "api_name": "重巡新栖姬-坏"
+  },
+  {
+    "api_id": 2315,
+    "api_name": "重巡新栖姬-坏"
+  },
+  {
+    "api_id": 2316,
+    "api_name": "重巡新栖姬-坏"
+  },
+  {
+    "api_id": 2317,
+    "api_name": "轻巡Mu级"
+  },
+  {
+    "api_id": 2318,
+    "api_name": "轻巡Mu级"
+  },
+  {
+    "api_id": 2319,
+    "api_name": "轻巡Mu级"
+  },
+  {
+    "api_id": 2320,
+    "api_name": "轻巡Mu级-坏"
+  },
+  {
+    "api_id": 2321,
+    "api_name": "轻巡Mu级-坏"
+  },
+  {
+    "api_id": 2322,
+    "api_name": "轻巡Mu级-坏"
+  },
+  {
+    "api_id": 2323,
+    "api_name": "峡湾栖姬"
+  },
+  {
+    "api_id": 2324,
+    "api_name": "峡湾栖姬"
+  },
+  {
+    "api_id": 2325,
+    "api_name": "峡湾栖姬"
+  },
+  {
+    "api_id": 2326,
+    "api_name": "峡湾栖姬-坏"
+  },
+  {
+    "api_id": 2327,
+    "api_name": "峡湾栖姬-坏"
+  },
+  {
+    "api_id": 2328,
+    "api_name": "峡湾栖姬-坏"
+  },
+  {
+    "api_id": 2329,
+    "api_name": "深海登陆小鬼"
+  },
+  {
+    "api_id": 2330,
+    "api_name": "深海登陆小鬼"
+  },
+  {
+    "api_id": 2331,
+    "api_name": "深海登陆小鬼"
+  },
+  {
+    "api_id": 2332,
+    "api_name": "峡湾单骑"
+  },
+  {
+    "api_id": 2333,
+    "api_name": "峡湾单骑"
+  },
+  {
+    "api_id": 2334,
+    "api_name": "峡湾单骑"
+  },
+  {
+    "api_id": 2335,
+    "api_name": "峡湾单骑-坏"
+  },
+  {
+    "api_id": 2336,
+    "api_name": "峡湾单骑-坏"
+  },
+  {
+    "api_id": 2337,
+    "api_name": "峡湾单骑-坏"
+  },
+  {
+    "api_id": 2338,
+    "api_name": "巡洋战舰水姬"
+  },
+  {
+    "api_id": 2339,
+    "api_name": "巡洋战舰水姬"
+  },
+  {
+    "api_id": 2340,
+    "api_name": "巡洋战舰水姬"
+  },
+  {
+    "api_id": 2341,
+    "api_name": "巡洋战舰水姬-坏"
+  },
+  {
+    "api_id": 2342,
+    "api_name": "巡洋战舰水姬-坏"
+  },
+  {
+    "api_id": 2343,
+    "api_name": "巡洋战舰水姬-坏"
+  },
+  {
+    "api_id": 2344,
+    "api_name": "深海空母蜂姬"
+  },
+  {
+    "api_id": 2345,
+    "api_name": "深海空母蜂姬"
+  },
+  {
+    "api_id": 2346,
+    "api_name": "深海空母蜂姬"
+  },
+  {
+    "api_id": 2347,
+    "api_name": "深海空母蜂姬-坏"
+  },
+  {
+    "api_id": 2348,
+    "api_name": "深海空母蜂姬-坏"
+  },
+  {
+    "api_id": 2349,
+    "api_name": "深海空母蜂姬-坏"
+  },
+  {
+    "api_id": 2350,
+    "api_name": "层间栖舰水鬼长女"
+  },
+  {
+    "api_id": 2351,
+    "api_name": "层间栖舰水鬼长女"
+  },
+  {
+    "api_id": 2352,
+    "api_name": "层间栖舰水鬼长女"
+  },
+  {
+    "api_id": 2353,
+    "api_name": "层间栖舰水鬼长女-坏"
+  },
+  {
+    "api_id": 2354,
+    "api_name": "层间栖舰水鬼长女-坏"
+  },
+  {
+    "api_id": 2355,
+    "api_name": "层间栖舰水鬼长女-坏"
+  },
+  {
+    "api_id": 2356,
+    "api_name": "层间栖舰水鬼次女"
+  },
+  {
+    "api_id": 2357,
+    "api_name": "层间栖舰水鬼次女"
+  },
+  {
+    "api_id": 2358,
+    "api_name": "层间栖舰水鬼次女"
+  },
+  {
+    "api_id": 2359,
+    "api_name": "层间栖舰水鬼次女-坏"
+  },
+  {
+    "api_id": 2360,
+    "api_name": "层间栖舰水鬼次女-坏"
+  },
+  {
+    "api_id": 2361,
+    "api_name": "层间栖舰水鬼次女-坏"
+  },
+  {
+    "api_id": 2362,
+    "api_name": "防空巡新栖姬"
+  },
+  {
+    "api_id": 2363,
+    "api_name": "防空巡新栖姬"
+  },
+  {
+    "api_id": 2364,
+    "api_name": "防空巡新栖姬"
+  },
+  {
+    "api_id": 2365,
+    "api_name": "防空巡新栖姬-坏"
+  },
+  {
+    "api_id": 2366,
+    "api_name": "防空巡新栖姬-坏"
+  },
+  {
+    "api_id": 2367,
+    "api_name": "防空巡新栖姬-坏"
+  },
+  {
+    "api_id": 2368,
+    "api_name": "高速轻空母首鬼"
+  },
+  {
+    "api_id": 2369,
+    "api_name": "高速轻空母首鬼"
+  },
+  {
+    "api_id": 2370,
+    "api_name": "高速轻空母首鬼"
+  },
+  {
+    "api_id": 2371,
+    "api_name": "高速轻空母首鬼-坏"
+  },
+  {
+    "api_id": 2372,
+    "api_name": "高速轻空母首鬼-坏"
+  },
+  {
+    "api_id": 2373,
+    "api_name": "高速轻空母首鬼-坏"
+  },
+  {
+    "api_id": 2374,
+    "api_name": "轻巡U级"
+  },
+  {
+    "api_id": 2375,
+    "api_name": "轻巡U级"
+  },
+  {
+    "api_id": 2376,
+    "api_name": "轻巡U级"
+  },
+  {
+    "api_id": 2377,
+    "api_name": "轻巡U级-坏"
+  },
+  {
+    "api_id": 2378,
+    "api_name": "轻巡U级-坏"
+  },
+  {
+    "api_id": 2379,
+    "api_name": "轻巡U级-坏"
+  },
+  {
+    "api_id": 2380,
+    "api_name": "重巡WI级"
+  },
+  {
+    "api_id": 2381,
+    "api_name": "重巡WI级"
+  },
+  {
+    "api_id": 2382,
+    "api_name": "重巡WI级"
+  },
+  {
+    "api_id": 2383,
+    "api_name": "重巡WI级-坏"
+  },
+  {
+    "api_id": 2384,
+    "api_name": "重巡WI级-坏"
+  },
+  {
+    "api_id": 2385,
+    "api_name": "重巡WI级-坏"
+  },
+  {
+    "api_id": 2386,
+    "api_name": "法兰西哀重姬"
+  },
+  {
+    "api_id": 2387,
+    "api_name": "法兰西哀重姬"
+  },
+  {
+    "api_id": 2388,
+    "api_name": "法兰西哀重姬"
+  },
+  {
+    "api_id": 2389,
+    "api_name": "法兰西哀重姬-坏"
+  },
+  {
+    "api_id": 2390,
+    "api_name": "法兰西哀重姬-坏"
+  },
+  {
+    "api_id": 2391,
+    "api_name": "法兰西哀重姬-坏"
+  },
+  {
+    "api_id": 2392,
+    "api_name": "法兰西空母笼姬"
+  },
+  {
+    "api_id": 2393,
+    "api_name": "法兰西空母笼姬"
+  },
+  {
+    "api_id": 2394,
+    "api_name": "法兰西空母笼姬"
+  },
+  {
+    "api_id": 2395,
+    "api_name": "法兰西空母笼姬-坏"
+  },
+  {
+    "api_id": 2396,
+    "api_name": "法兰西空母笼姬-坏"
+  },
+  {
+    "api_id": 2397,
+    "api_name": "法兰西空母笼姬-坏"
   }
 ]
