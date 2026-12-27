@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27.2",
+  "version": "2026-12-27.3",
   "files": [
     {
       "path": "npc.json",
@@ -20,7 +20,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 驱逐舰",
-      "sha256": "9f4bae564e838e6735aa8514ddfa21d2006824e8b3bc0fd9eb237212db39b9a4"
+      "sha256": "d49e53a03004e4369d3c3228dac35af650860702a40aaa4f00fd64976382ddb7"
     },
     {
       "path": "ships/cl.json",
@@ -48,7 +48,7 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 航空母舰",
-      "sha256": "e1ec00dd80c7af0cbd3f62d8a58035a28d68905b95d6cd9f7c2303368388731b"
+      "sha256": "3f0ed2033cb3203c9d42bbbcdd1692298493522668869461bcd3b2da5bb33d02"
     },
     {
       "path": "ships/ss.json",
@@ -76,7 +76,7 @@
       "type": "ships",
       "enabled": false,
       "label": "季节限定 · 圣诞",
-      "sha256": "74874fdd21a08d458570d39334508df05529d0d57bb78c01cda7f8735b8626ba"
+      "sha256": "2d7cb7badf016fb54a073920879aa5ce0c92d1b929687b347ce8e4b763869848"
     },
     {
       "path": "seasonal/end_of_year.json",
