@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27.1",
+  "version": "2026-12-27.2",
   "files": [
     {
       "path": "npc.json",
@@ -83,7 +83,7 @@
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 年末",
-      "sha256": "bc585900c315e78fd329bc1a51291105f0712f1c309405700443df0bb4f47522"
+      "sha256": "fb4294f514f10ec059125f4a624668e85134d436283f21e5a482966cee75d8bf"
     }
   ]
 }
