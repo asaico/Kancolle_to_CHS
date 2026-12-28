@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-27.4",
+  "version": "2026-12-28.2",
   "files": [
     {
       "path": "npc.json",
@@ -7,6 +7,13 @@
       "enabled": true,
       "label": "NPC 语音（任务娘/道具屋/改修等）",
       "sha256": "7f0f519267e0f06d0b1bb80dd73702333116b2d12e203632f61e02d21c7008d2"
+    },
+    {
+      "path": "titlecall.json",
+      "type": "titlecall",
+      "enabled": true,
+      "label": "启动标题语音 (titlecall_1 / titlecall_2)",
+      "sha256": "d067af53f3ba21a50a1131bb6d7c0c071bd9595b39ee54f20e60ae72538e9ecd"
     },
     {
       "path": "ships/de.json",
