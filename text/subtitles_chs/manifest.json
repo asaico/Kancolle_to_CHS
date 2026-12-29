@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-28.2",
+  "version": "2026-12-29.1",
   "files": [
     {
       "path": "npc.json",
       "type": "npc",
       "enabled": true,
       "label": "NPC 语音（任务娘/道具屋/改修等）",
-      "sha256": "7f0f519267e0f06d0b1bb80dd73702333116b2d12e203632f61e02d21c7008d2"
+      "sha256": "dcb785247ed2c40480f26f8760c44ccd5e8b6bb5f71ceb959bfd2b10e2d949cd"
     },
     {
       "path": "titlecall.json",
@@ -20,77 +20,77 @@
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 海防舰",
-      "sha256": "79f2be78bd80383d43a509fd5e7043d32ed7211ad4c895d712021633f68e81af"
+      "sha256": "3084d386052be2ac4fc7852e48550b64cca3b5d3a05f1c51cdb339778d640dba"
     },
     {
       "path": "ships/dd.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 驱逐舰",
-      "sha256": "d49e53a03004e4369d3c3228dac35af650860702a40aaa4f00fd64976382ddb7"
+      "sha256": "1baa0e48719e00726c3027209d3be564c2cb48591ac5de0981b51f12309619f8"
     },
     {
       "path": "ships/cl.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 轻巡/雷巡/练巡",
-      "sha256": "3f3450c7457d7c1c99a16bbc057973778f570e76e554f0896a6a0a1df485db6d"
+      "sha256": "3f8c153ff9644034d62840100f5c820616264485850b2fe00ad1391de12ea0cc"
     },
     {
       "path": "ships/ca.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 重巡/航巡",
-      "sha256": "bb4cda7f1b756a4d19c7143ce4cfb8521619312ade37ee24252b7e7edb32fa73"
+      "sha256": "3a68c8e407fa8d4f38284c930e21a3579ef98aad7cca88bb8f7eb25ff277bc76"
     },
     {
       "path": "ships/bb.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 战列舰",
-      "sha256": "3110ad5968b266b1a3648b7127826f5f2e477ac53f5e247f7257af5ba6b32680"
+      "sha256": "82dd625b08d63a4b4f413d7b34ca5c66fabb140309ee36642684c6e7bf53685c"
     },
     {
       "path": "ships/cv.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 航空母舰",
-      "sha256": "3f0ed2033cb3203c9d42bbbcdd1692298493522668869461bcd3b2da5bb33d02"
+      "sha256": "62201f8d018c8cceee25394fcb28281a58935c671047ea8a5a935c4f2e784758"
     },
     {
       "path": "ships/ss.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 潜艇",
-      "sha256": "b39913da376ec0878b928bb5428f251dee05269f27991d533d882f0af68f3f06"
+      "sha256": "beab71adba64c978cbc19f70e7090fc9894f16fdec9526953d3a9f1b4ae94af1"
     },
     {
       "path": "ships/aux.json",
       "type": "ships",
       "enabled": true,
       "label": "常驻 · 辅助舰艇",
-      "sha256": "cc47a3fc349a7755e5111ea8e9234f963708f127f391a5adf8e4618ed99bf9b4"
+      "sha256": "a511f06040f8170284ccd489a383b85cd82f07bcbe6569ebd008d3381046ed47"
     },
     {
       "path": "seasonal/winter.json",
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 冬季",
-      "sha256": "cefc12348bf63658d3d5abf5b3dc75ec58a86d09741be540e76037a4a5154516"
+      "sha256": "9026d0f6baaf0fe182250ace6b174a79583721d66a11751f870678b25824da98"
     },
     {
       "path": "seasonal/xmas.json",
       "type": "ships",
       "enabled": false,
       "label": "季节限定 · 圣诞",
-      "sha256": "2d7cb7badf016fb54a073920879aa5ce0c92d1b929687b347ce8e4b763869848"
+      "sha256": "f0fc4545c6cbae8e1507cd9ddac09f0ab1e54180164c4e92ce53de8cd66b3837"
     },
     {
       "path": "seasonal/end_of_year.json",
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 年末",
-      "sha256": "7dbfaace74226602547c947b714c1638624032bbb76415d5a09c8611e696ff9e"
+      "sha256": "8a68b1c1bd167d6d9251c7c7a14ce35519eada20ebf7701afe663ab3e3779df2"
     }
   ]
 }
