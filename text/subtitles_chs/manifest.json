@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30.3",
+  "version": "2026-12-31.1",
   "files": [
     {
       "path": "npc.json",
@@ -88,9 +88,16 @@
     {
       "path": "seasonal/end_of_year.json",
       "type": "ships",
-      "enabled": true,
+      "enabled": false,
       "label": "季节限定 · 年末",
       "sha256": "8a68b1c1bd167d6d9251c7c7a14ce35519eada20ebf7701afe663ab3e3779df2"
+    },
+    {
+      "path": "seasonal/new_year.json",
+      "type": "ships",
+      "enabled": true,
+      "label": "季节限定 · 新年",
+      "sha256": "390ad5be653ab3ff1cca19a9ac91025c7dc452c17dc41a5686e2ed48ba6d0da3"
     }
   ]
 }
