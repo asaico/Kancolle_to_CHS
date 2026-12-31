@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31.1",
+  "version": "2026-12-31.2",
   "files": [
     {
       "path": "npc.json",
@@ -97,7 +97,7 @@
       "type": "ships",
       "enabled": true,
       "label": "季节限定 · 新年",
-      "sha256": "390ad5be653ab3ff1cca19a9ac91025c7dc452c17dc41a5686e2ed48ba6d0da3"
+      "sha256": "d7e6874517e868abcf349a9a1cc7bb5ee52e6fd9311e98b68025f1a660f3b289"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "_meta": {
     "name": "砍口垒汉化计划 · 季节限定 · 新年",
     "version": "20270101",
-    "note": "新年期间限定语音覆写（过季可在 manifest.json 设 enabled: false 屏蔽）；基于 2027-01-01 官服 CDN 实测音频全量听写校对，当前收录 797 个形态 / 827 条日中双语字幕"
+    "note": "新年期间限定语音覆写（过季可在 manifest.json 设 enabled: false 屏蔽）；基于 2027-01-01 官服 CDN 实测音频全量听写校对，当前收录 799 个形态 / 829 条日中双语字幕"
   },
   // 1 睦月
   "1": {
@@ -558,6 +558,10 @@
   // 154 香取
   "154": {
     "2": { "jp": "提督、明けましておめでとうございます。今年こそ一緒に…遠洋航海、しちゃいます？", "zh": "提督，新年快乐。今年要不要一起……去远洋航海呢？" } // 母港1
+  },
+  // 155 伊401
+  "155": {
+    "2": { "jp": "提督ぅ、私の活躍できる作戦、ちゃんと考えてよね。本当だよ？お願いなんだからね。ね？", "zh": "提督——，要好好想想能让我大显身手的作战哦。说真的哦？拜托你了嘛。好不好？" } // 母港1
   },
   // 156 大凤改
   "156": {
@@ -1366,6 +1370,10 @@
   // 401 伊19改
   "401": {
     "2": { "jp": "提督！明けましておめでとう、なの！今年も、イクをよろしくお願いするの！するのー！", "zh": "提督！新年快乐哦！今年也请多多关照伊库哦！要好好关照呀——！" } // 母港1
+  },
+  // 403 伊401改
+  "403": {
+    "2": { "jp": "提督ぅ、私の活躍できる作戦、ちゃんと考えてよね。本当だよ？お願いなんだからね。ね？", "zh": "提督——，要好好想想能让我大显身手的作战哦。说真的哦？拜托你了嘛。好不好？" } // 母港1
   },
   // 405 春雨
   "405": {
@@ -3118,7 +3126,7 @@
   },
   // 1023 Independence
   "1023": {
-    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. 我会永远与您和舰队同在。" } // 母港1
+    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. Always with you and fleet." } // 母港1
   },
   // 1025 Wasp
   "1025": {
@@ -3130,7 +3138,7 @@
   },
   // 1028 Independence改
   "1028": {
-    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. 我会永远与您和舰队同在。" } // 母港1
+    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. Always with you and fleet." } // 母港1
   },
   // 1030 Wasp改
   "1030": {
@@ -3155,7 +3163,7 @@
   },
   // 1036 Independence Flight II
   "1036": {
-    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. 我会永远与您和舰队同在。" } // 母港1
+    "2": { "jp": "Happy New Year, Admiral. Always with you and fleet.", "zh": "Happy New Year, Admiral. Always with you and fleet." } // 母港1
   },
   // 1040 吹雪改三护(六式)
   "1040": {
