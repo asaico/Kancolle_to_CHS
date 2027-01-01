@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-31.2",
+  "version": "2027-01-01.1",
   "files": [
     {
       "path": "npc.json",
@@ -74,7 +74,7 @@
     {
       "path": "seasonal/winter.json",
       "type": "ships",
-      "enabled": true,
+      "enabled": false,
       "label": "季节限定 · 冬季",
       "sha256": "9026d0f6baaf0fe182250ace6b174a79583721d66a11751f870678b25824da98"
     },
